@@ -104,6 +104,20 @@ describe('HintService wing pivots', () => {
     expect(hint?.pivotCell).toBe(10)
     expect(hint?.premiseCells).toEqual([10, 11, 19])
   })
+
+  it.each([
+    'xy-wing',
+    'xyz-wing',
+  ] as const)('explains the highlighted %s pivot when a wing comes before it on the board', (techniqueId) => {
+    const hint = new HintService(new FixtureHintProvider(techniqueId, [11, 10, 19]))
+      .getNextHint(SudokuGrid.empty())
+
+    expect(hint?.pivotCell).toBe(11)
+    expect(hint?.details.strategy.evidence).toEqual(expect.arrayContaining([
+      expect.stringMatching(/^Pivot cell: r2c3 /),
+      expect.stringMatching(/^Wing cells: r2c2 .* and r3c2 /),
+    ]))
+  })
 })
 
 describe('HintService candidate eliminations', () => {

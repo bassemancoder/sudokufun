@@ -130,7 +130,8 @@ export class HintDetailBuilder {
     return `r${this.topology.getRowIndex(cellIndex) + 1}c${this.topology.getColumnIndex(cellIndex) + 1}`
   }
 
+  // Keeps the given order: wing explanations rely on the pivot being the first premise.
   private unique(values: readonly number[]): number[] {
-    return [...new Set(values)].sort((first, second) => first - second)
+    return [...new Set(values)]
   }
 }
