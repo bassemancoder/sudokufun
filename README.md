@@ -4,6 +4,98 @@
 
 A mobile-first Sudoku PWA built with React, TypeScript, and Vite. The application runs entirely in the browser, stores progress in IndexedDB, and loads a committed catalog of uniquely solvable puzzles.
 
+## Levels
+
+The catalog has 10,000 puzzles in seven levels. Each has exactly one solution and can be solved by logic alone, without guessing. The level is set by the hardest technique a puzzle needs, not by how many numbers it starts with. You can also generate new puzzles at any level.
+
+| Level | Puzzles | Starting numbers | What it takes |
+| --- | ---: | ---: | --- |
+| [Entry](https://bassemancoder.github.io/sudokufun/#/catalog/entry/1) | 2,000 | 45–46 | Only cells with a single possible number |
+| [Easy](https://bassemancoder.github.io/sudokufun/#/catalog/easy/1) | 2,000 | 24–40 | Hidden Singles, sometimes Block Elimination |
+| [Medium](https://bassemancoder.github.io/sudokufun/#/catalog/medium/1) | 2,250 | 24–36 | At least one Intermediate technique |
+| [Hard](https://bassemancoder.github.io/sudokufun/#/catalog/hard/1) | 2,250 | 22–32 | At least one Advanced technique |
+| [Expert](https://bassemancoder.github.io/sudokufun/#/catalog/expert/1) | 1,050 | 26–30 | At least one Expert technique |
+| [Master](https://bassemancoder.github.io/sudokufun/#/catalog/master/1) | 300 | 24–29 | At least one Master technique |
+| [Impossible](https://bassemancoder.github.io/sudokufun/#/catalog/impossible/1) | 150 | 24–28 | Master techniques, in longer and more demanding solutions |
+
+## Techniques and strategies
+
+The game teaches 44 techniques. Each links to its lesson, with the rule and a worked example on a board.
+
+- **Hints:** the game can find the technique in your puzzle and explain it (39 techniques). The other 5 are lessons only.
+- **Practice:** there is a set of puzzles that use the technique (29 techniques).
+
+In the tables, a *candidate* is a number that could still go in a cell, a *house* is a row, column, or box, a *bivalue* cell has exactly two candidates, and a *conjugate* link means a number has only two possible places in a house.
+
+### Basic (Entry and Easy)
+
+| Technique | The idea | Hints | Practice |
+| --- | --- | :---: | :---: |
+| [Single Candidate](https://bassemancoder.github.io/sudokufun/#/lessons/naked-single) | A cell has only one legal candidate. | ✓ |  |
+| [Hidden Single](https://bassemancoder.github.io/sudokufun/#/lessons/hidden-single) | A digit has only one possible cell in a house. | ✓ |  |
+| [Block Elimination](https://bassemancoder.github.io/sudokufun/#/lessons/block-elimination) | A box and line restrict one another. | ✓ |  |
+
+### Intermediate (Medium)
+
+| Technique | The idea | Hints | Practice |
+| --- | --- | :---: | :---: |
+| [Naked Pair](https://bassemancoder.github.io/sudokufun/#/lessons/naked-pair) | Two cells contain the same two candidates. | ✓ | ✓ |
+| [Hidden Pair](https://bassemancoder.github.io/sudokufun/#/lessons/hidden-pair) | Two digits occur in only the same two cells. | ✓ | ✓ |
+| [Naked Triple](https://bassemancoder.github.io/sudokufun/#/lessons/naked-triple) | Three cells contain only three digits between them. | ✓ | ✓ |
+| [Hidden Triple](https://bassemancoder.github.io/sudokufun/#/lessons/hidden-triple) | Three digits are limited to three cells. | ✓ | ✓ |
+| [Naked Quad](https://bassemancoder.github.io/sudokufun/#/lessons/naked-quad) | Four cells contain only four digits between them. | ✓ | ✓ |
+| [Hidden Quad](https://bassemancoder.github.io/sudokufun/#/lessons/hidden-quad) | Four digits are limited to four cells. | ✓ | ✓ |
+| [X-Wing](https://bassemancoder.github.io/sudokufun/#/lessons/x-wing) | A digit forms a rectangle across two rows or columns. | ✓ | ✓ |
+| [Finned X-Wing](https://bassemancoder.github.io/sudokufun/#/lessons/finned-x-wing) | An X-Wing has extra candidates confined to one box. | ✓ | ✓ |
+| [Sashimi X-Wing](https://bassemancoder.github.io/sudokufun/#/lessons/sashimi-x-wing) | A finned X-Wing is missing one core corner. | ✓ | ✓ |
+| [XY-Wing](https://bassemancoder.github.io/sudokufun/#/lessons/xy-wing) | A bivalue pivot links two bivalue wings. | ✓ | ✓ |
+| [XYZ-Wing](https://bassemancoder.github.io/sudokufun/#/lessons/xyz-wing) | A trivalue pivot links two bivalue wings. | ✓ | ✓ |
+| [Skyscraper](https://bassemancoder.github.io/sudokufun/#/lessons/skyscraper) | Two conjugate strings share one base line. | ✓ | ✓ |
+| [Two-String Kite](https://bassemancoder.github.io/sudokufun/#/lessons/two-string-kite) | A conjugate row and column connect through one box. | ✓ | ✓ |
+
+### Advanced (Hard)
+
+| Technique | The idea | Hints | Practice |
+| --- | --- | :---: | :---: |
+| [WXYZ-Wing](https://bassemancoder.github.io/sudokufun/#/lessons/wxyz-wing) | Four cells contain four digits with one non-restricted candidate. | ✓ | ✓ |
+| [Bivalue Universal Grave](https://bassemancoder.github.io/sudokufun/#/lessons/bivalue-universal-grave) | Every unsolved cell is bivalue except one BUG+1 pivot. | ✓ | ✓ |
+| [Swordfish](https://bassemancoder.github.io/sudokufun/#/lessons/swordfish) | A digit forms a size-three fish. | ✓ | ✓ |
+| [Finned Swordfish](https://bassemancoder.github.io/sudokufun/#/lessons/finned-swordfish) | A Swordfish has extra candidates confined to one box. | ✓ | ✓ |
+| [Sashimi Swordfish](https://bassemancoder.github.io/sudokufun/#/lessons/sashimi-swordfish) | A finned Swordfish has a missing core candidate. | ✓ | ✓ |
+| [Jellyfish](https://bassemancoder.github.io/sudokufun/#/lessons/jellyfish) | A digit forms a size-four fish. | ✓ | ✓ |
+| [Unique Rectangle](https://bassemancoder.github.io/sudokufun/#/lessons/unique-rectangle) | Four cells threaten a two-solution rectangle. | ✓ | ✓ |
+| [Tridagons](https://bassemancoder.github.io/sudokufun/#/lessons/tridagons) | Three digits repeat around an aligned multi-box pattern. | ✓ |  |
+| [Dynamic Strong Chain](https://bassemancoder.github.io/sudokufun/#/lessons/dynamic-strong-chain) | Assumption branches trigger ordinary deductions dynamically. |  |  |
+| [W-Wing](https://bassemancoder.github.io/sudokufun/#/lessons/w-wing) | Two identical bivalue cells are linked by a conjugate digit. | ✓ | ✓ |
+| [XY-Chain](https://bassemancoder.github.io/sudokufun/#/lessons/xy-chain) | A chain of bivalue cells alternates linked candidates. | ✓ | ✓ |
+| [Hidden Unique Rectangle](https://bassemancoder.github.io/sudokufun/#/lessons/hidden-unique-rectangle) | Strong links reveal a hidden deadly rectangle. | ✓ | ✓ |
+| [Finned Jellyfish](https://bassemancoder.github.io/sudokufun/#/lessons/finned-jellyfish) | A Jellyfish has extra candidates confined to one box. | ✓ | ✓ |
+| [Sashimi Jellyfish](https://bassemancoder.github.io/sudokufun/#/lessons/sashimi-jellyfish) | A finned Jellyfish has an incomplete core. | ✓ | ✓ |
+| [Simple Coloring](https://bassemancoder.github.io/sudokufun/#/lessons/simple-coloring) | One conjugate-link component alternates between two colors. | ✓ | ✓ |
+
+### Expert
+
+| Technique | The idea | Hints | Practice |
+| --- | --- | :---: | :---: |
+| [Grouped Chain](https://bassemancoder.github.io/sudokufun/#/lessons/grouped-chain) | Strong and weak links may use groups of candidates as nodes. | ✓ | ✓ |
+| [Empty Rectangle](https://bassemancoder.github.io/sudokufun/#/lessons/empty-rectangle) | A box candidate pattern occupies one row and one column. | ✓ | ✓ |
+| [Bidirectional Rectangle](https://bassemancoder.github.io/sudokufun/#/lessons/bidirectional-rectangle) | A rectangle supports implications in both directions. |  |  |
+| [Cell Forcing Chains](https://bassemancoder.github.io/sudokufun/#/lessons/cell-forcing-chain) | Every candidate of one cell is considered as a branch. |  |  |
+| [Unit Forcing Chains](https://bassemancoder.github.io/sudokufun/#/lessons/unit-forcing-chain) | Every position for one digit in a house is considered. |  |  |
+| [Contradiction Forcing Chains](https://bassemancoder.github.io/sudokufun/#/lessons/contradiction-forcing-chain) | One state of a candidate leads to contradiction. |  |  |
+| [Multi Coloring](https://bassemancoder.github.io/sudokufun/#/lessons/multi-coloring) | Several conjugate-link color clusters interact. | ✓ | ✓ |
+| [Junior Exocet](https://bassemancoder.github.io/sudokufun/#/lessons/junior-exocet) | Two base cells project candidate digits through target cells. | ✓ |  |
+| [Fireworks](https://bassemancoder.github.io/sudokufun/#/lessons/fireworks) | Three digits interact through row, column, and box spokes. | ✓ |  |
+
+### Master
+
+| Technique | The idea | Hints | Practice |
+| --- | --- | :---: | :---: |
+| [Sue de Coq](https://bassemancoder.github.io/sudokufun/#/lessons/sue-de-coq) | Two almost-locked sets intersect a line and box. | ✓ |  |
+| [SK Loop](https://bassemancoder.github.io/sudokufun/#/lessons/sk-loop) | Four corner houses form a loop of locked candidate groups. | ✓ |  |
+| [Almost Locked Set](https://bassemancoder.github.io/sudokufun/#/lessons/almost-locked-set) | N cells contain N+1 candidates. | ✓ |  |
+| [ALS-XY-Wing](https://bassemancoder.github.io/sudokufun/#/lessons/als-xy-wing) | Three almost locked sets form a short RCC chain. | ✓ |  |
+
 ## Run locally
 
 From Git Bash, WSL, macOS, or Linux:
