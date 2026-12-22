@@ -134,6 +134,6 @@ pwsh ./scripts/deploy-azure.ps1 `
 
 If the custom domain already points somewhere else, deployment stops before replacing DNS. Use `-ReplaceDnsRecord` only after confirming the existing target can be safely replaced.
 
-## GitHub Pages
+## License
 
-The existing `.github/workflows/deploy.yml` workflow remains independent. It builds with `/sudokufun/` as its base path and deploys to GitHub Pages. Azure builds at `/`, so both hosting targets can coexist.
+Sudoku Fun is available under the [MIT License](LICENSE).
