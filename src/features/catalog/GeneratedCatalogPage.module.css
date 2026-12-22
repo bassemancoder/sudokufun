@@ -1,0 +1,118 @@
+.intro {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.intro h1 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 38px;
+}
+
+.intro > p:not(.eyebrow) {
+  margin: 0;
+  color: var(--color-muted);
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--color-cobalt);
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.generateButton,
+.catalogLink {
+  display: inline-flex;
+  min-height: 44px;
+  padding: 10px 14px;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border-radius: var(--radius-small);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.generateButton {
+  border: 1px solid var(--color-cobalt);
+  color: white;
+  background: var(--color-cobalt);
+}
+
+.catalogLink {
+  border: 1px solid var(--color-line);
+  color: var(--color-ink);
+  background: var(--color-surface);
+}
+
+.puzzleList {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 8px;
+}
+
+.puzzle,
+.puzzleProgress,
+.puzzleSolved {
+  display: grid;
+  min-height: 92px;
+  padding: 13px;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-small);
+  color: var(--color-ink);
+  background: var(--color-surface);
+  text-decoration: none;
+}
+
+.puzzleProgress {
+  border-color: var(--color-cobalt);
+  background: var(--color-cobalt-soft);
+}
+
+.puzzleSolved {
+  border-color: var(--color-green);
+  background: var(--color-green-soft);
+}
+
+.code {
+  overflow-wrap: anywhere;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.details,
+.status {
+  color: var(--color-muted);
+  font-size: 12px;
+}
+
+.status {
+  align-self: end;
+  margin-top: 8px;
+  font-weight: 700;
+}
+
+.empty {
+  display: grid;
+  min-height: 240px;
+  place-items: center;
+  align-content: center;
+  gap: 14px;
+  border-block: 1px solid var(--color-line);
+  text-align: center;
+}
+
+.empty h2 {
+  margin: 0;
+  font-family: var(--font-display);
+}

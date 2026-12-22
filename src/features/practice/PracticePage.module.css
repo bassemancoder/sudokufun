@@ -1,0 +1,335 @@
+.page {
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.intro {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+
+.intro h1 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 42px;
+  line-height: 1;
+}
+
+.intro > p:last-child {
+  max-width: 600px;
+  margin: 0;
+  color: var(--color-muted);
+  line-height: 1.5;
+}
+
+.eyebrow,
+.resultEyebrow {
+  margin: 0;
+  color: var(--color-cobalt);
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.techniqueSections {
+  display: grid;
+  gap: 30px;
+}
+
+.techniqueSection h2 {
+  margin: 0 0 12px;
+  font-family: var(--font-display);
+  font-size: 23px;
+}
+
+.techniqueList {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.technique,
+.techniqueActive {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr) auto;
+  min-height: 68px;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 11px;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-small);
+  color: var(--color-ink);
+  background: var(--color-surface);
+  text-decoration: none;
+}
+
+.techniqueActive {
+  border-color: var(--color-cobalt);
+  color: var(--color-cobalt);
+  background: var(--color-cobalt-soft);
+}
+
+.lessonNumber {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border-radius: var(--radius-small);
+  color: var(--color-cobalt);
+  background: var(--color-cobalt-soft);
+  font-size: 14px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.techniqueActive .lessonNumber {
+  color: white;
+  background: var(--color-cobalt);
+}
+
+.techniqueName {
+  display: grid;
+  min-width: 0;
+  gap: 3px;
+}
+
+.techniqueName strong {
+  overflow-wrap: anywhere;
+  font-size: 14px;
+}
+
+.techniqueName small {
+  color: var(--color-muted);
+  font-size: 11px;
+}
+
+.results {
+  margin-top: 38px;
+  padding-top: 26px;
+  border-top: 2px solid var(--color-ink);
+}
+
+.sectionHeader,
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.sectionHeader {
+  margin-bottom: 16px;
+}
+
+.sectionHeader h2 {
+  margin: 3px 0 4px;
+  font-family: var(--font-display);
+  font-size: 27px;
+}
+
+.sectionHeader p:last-child {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 13px;
+}
+
+.resultActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.lessonLink {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 11px;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-small);
+  color: var(--color-ink);
+  background: var(--color-surface);
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.filterToggle {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-muted);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.filterToggle input {
+  position: relative;
+  width: 40px;
+  height: 22px;
+  margin: 0;
+  appearance: none;
+  border: 1px solid var(--color-line);
+  border-radius: 11px;
+  background: #e5e7e9;
+}
+
+.filterToggle input::after {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--color-surface);
+  box-shadow: 0 1px 3px rgb(32 36 42 / 25%);
+  content: '';
+}
+
+.filterToggle input:checked {
+  border-color: var(--color-cobalt);
+  background: var(--color-cobalt);
+}
+
+.filterToggle input:checked::after {
+  transform: translateX(18px);
+}
+
+.puzzleGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
+  gap: 6px;
+}
+
+.puzzle,
+.puzzleSolved,
+.puzzleProgress {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  min-height: 58px;
+  padding: 6px 5px;
+  place-items: center;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-small);
+  color: var(--color-ink);
+  background: var(--color-surface);
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.puzzleSolved {
+  border-color: var(--color-green);
+  color: var(--color-green);
+  background: var(--color-green-soft);
+}
+
+.puzzleProgress {
+  position: relative;
+  border-color: var(--color-cobalt);
+  color: var(--color-cobalt);
+  background: var(--color-cobalt-soft);
+}
+
+.puzzleProgress::after {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-cobalt);
+  content: '';
+}
+
+.puzzleCode {
+  align-self: center;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.puzzleTime {
+  align-self: end;
+  color: inherit;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1;
+  opacity: 0.78;
+}
+
+.emptyState {
+  display: grid;
+  min-height: 120px;
+  margin: 34px 0 0;
+  place-items: center;
+  border-block: 1px solid var(--color-line);
+  color: var(--color-muted);
+  text-align: center;
+}
+
+.pagination {
+  margin-top: 20px;
+}
+
+.pageLink,
+.pageDisabled {
+  min-width: 92px;
+  padding: 10px 14px;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-small);
+  color: var(--color-ink);
+  background: var(--color-surface);
+  text-align: center;
+  text-decoration: none;
+}
+
+.pageDisabled {
+  color: var(--color-line);
+}
+
+@media (min-width: 760px) {
+  .techniqueList {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .intro h1 {
+    font-size: 34px;
+  }
+
+  .techniqueList {
+    grid-template-columns: 1fr;
+  }
+
+  .sectionHeader {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .resultActions {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .puzzleGrid {
+    grid-template-columns: repeat(auto-fill, minmax(76px, 1fr));
+  }
+}
+
+@media (max-width: 360px) {
+  .pagination {
+    gap: 8px;
+  }
+
+  .pageLink,
+  .pageDisabled {
+    min-width: 78px;
+    padding-inline: 9px;
+  }
+}

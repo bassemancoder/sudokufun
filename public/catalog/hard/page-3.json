@@ -1,0 +1,4877 @@
+{
+  "difficulty": "hard",
+  "page": 3,
+  "puzzles": [
+    {
+      "givens": "000000400090006301800103090600700200300902006002004007070509004509600010006000000",
+      "solution": "731295468295486371864173592648731259317952846952864137173529684529648713486317925",
+      "effortScore": 335,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 12,
+        "block-elimination": 3,
+        "naked-pair": 3,
+        "naked-single": 41,
+        "skyscraper": 1,
+        "naked-triple": 1,
+        "two-string-kite": 2,
+        "sashimi-x-wing": 1,
+        "finned-swordfish": 1,
+        "sashimi-swordfish": 1,
+        "finned-jellyfish": 1,
+        "hidden-unique-rectangle": 1,
+        "simple-coloring": 2
+      },
+      "seed": "4202608291816",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "308002006000000700010800290000050900600704002002060000064008010009000000200900604",
+      "solution": "378592146925641738416837295847253961691784352532169487764328519159476823283915674",
+      "effortScore": 201,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 20,
+        "block-elimination": 3,
+        "two-string-kite": 1,
+        "finned-x-wing": 1,
+        "swordfish": 1,
+        "sashimi-swordfish": 1,
+        "w-wing": 1,
+        "naked-single": 35
+      },
+      "seed": "3202608232944",
+      "featuredTechniqueId": "sashimi-swordfish"
+    },
+    {
+      "givens": "004300000502000030380070600100052090000904000060180007005040083040000205000007900",
+      "solution": "694318752572496831381275649138752496257964318469183527725649183946831275813527964",
+      "effortScore": 183,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 49,
+        "hidden-single": 4,
+        "block-elimination": 4,
+        "wxyz-wing": 1,
+        "xy-chain": 3,
+        "xy-wing": 1
+      },
+      "seed": "3202608230284",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "000000700060007040030091086400086020720000065050270001940860070070100050005000000",
+      "solution": "194658732568327149237491586419586327723914865856273491941865273372149658685732914",
+      "effortScore": 197,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 16,
+        "naked-single": 35,
+        "block-elimination": 3,
+        "naked-pair": 1,
+        "two-string-kite": 1,
+        "finned-x-wing": 1,
+        "w-wing": 1,
+        "hidden-unique-rectangle": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608241844",
+      "featuredTechniqueId": "hidden-unique-rectangle"
+    },
+    {
+      "givens": "050004002040970185709000000000090021002506900970080000000000208496028010200100060",
+      "solution": "158364792643972185729815634365497821812536947974281356531649278496728513287153469",
+      "effortScore": 167,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 37,
+        "hidden-single": 12,
+        "block-elimination": 3,
+        "sashimi-x-wing": 1,
+        "hidden-unique-rectangle": 2,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608242876",
+      "featuredTechniqueId": "wxyz-wing"
+    },
+    {
+      "givens": "005420000400010030000300004008030020506000807040080600200008000010050002000094700",
+      "solution": "365429178429817536781365294178536429536942817942781653294178365817653942653294781",
+      "effortScore": 299,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 41,
+        "hidden-single": 14,
+        "block-elimination": 4,
+        "skyscraper": 1,
+        "sashimi-x-wing": 1,
+        "w-wing": 2,
+        "two-string-kite": 2,
+        "hidden-unique-rectangle": 3,
+        "simple-coloring": 1
+      },
+      "seed": "3202608231420",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "000090763000306500000000082010080009002000800500060030820000000007805000639040000",
+      "solution": "451298763298376514376451982713584629962713845584962137825639471147825396639147258",
+      "effortScore": 351,
+      "hardestTechniqueId": "sashimi-swordfish",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 36,
+        "hidden-single": 19,
+        "block-elimination": 5,
+        "wxyz-wing": 5,
+        "two-string-kite": 1,
+        "finned-swordfish": 1,
+        "xy-wing": 3,
+        "sashimi-swordfish": 1,
+        "naked-pair": 1,
+        "skyscraper": 1,
+        "x-wing": 1
+      },
+      "seed": "3202608241439",
+      "featuredTechniqueId": "finned-swordfish"
+    },
+    {
+      "givens": "070000609806100040402009500000004900080070060003500000008300406060005102301000070",
+      "solution": "175423689896157243432869517217634958589271364643598721758312496964785132321946875",
+      "effortScore": 317,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 44,
+        "hidden-single": 7,
+        "block-elimination": 2,
+        "two-string-kite": 1,
+        "xyz-wing": 1,
+        "hidden-pair": 3,
+        "w-wing": 1,
+        "naked-pair": 2,
+        "skyscraper": 2,
+        "wxyz-wing": 2,
+        "simple-coloring": 1,
+        "xy-chain": 1,
+        "x-wing": 1,
+        "bivalue-universal-grave": 1
+      },
+      "seed": "3202608250202",
+      "featuredTechniqueId": "bivalue-universal-grave"
+    },
+    {
+      "givens": "008500307000300000700010060802000004070182090600000201040020009000006000905007100",
+      "solution": "128569347596374812734218965812695734473182596659743281347821659281956473965437128",
+      "effortScore": 196,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 50,
+        "hidden-single": 4,
+        "naked-triple": 2,
+        "skyscraper": 1,
+        "block-elimination": 1,
+        "hidden-unique-rectangle": 3,
+        "xy-chain": 1
+      },
+      "seed": "3202608233983",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "900016002000000650000324700820000100310000065006000078009145000032000000400270006",
+      "solution": "978516432243897651165324789827659143314782965596431278689145327732968514451273896",
+      "effortScore": 227,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 33,
+        "hidden-single": 18,
+        "block-elimination": 6,
+        "skyscraper": 2,
+        "w-wing": 2,
+        "hidden-unique-rectangle": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608242140",
+      "featuredTechniqueId": "w-wing"
+    },
+    {
+      "givens": "030007604900103000070000020004060002007405300600010400080000070000501008705900030",
+      "solution": "231857694946123857578694123854369712127485369693712485489236571362571948715948236",
+      "effortScore": 375,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 9,
+        "block-elimination": 7,
+        "hidden-pair": 7,
+        "xyz-wing": 2,
+        "hidden-unique-rectangle": 1,
+        "simple-coloring": 2,
+        "skyscraper": 1,
+        "naked-single": 44,
+        "two-string-kite": 3,
+        "finned-x-wing": 1,
+        "xy-wing": 1,
+        "xy-chain": 1
+      },
+      "seed": "4202608323057",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "009300170000060000170590000008000052095804760760000400000025084000080000084001500",
+      "solution": "529348176843167295176592843438716952295834761761259438617925384952483617384671529",
+      "effortScore": 201,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 40,
+        "hidden-single": 11,
+        "block-elimination": 3,
+        "hidden-pair": 1,
+        "naked-pair": 3,
+        "finned-swordfish": 1,
+        "sashimi-swordfish": 1,
+        "w-wing": 1,
+        "skyscraper": 1
+      },
+      "seed": "3202608233636",
+      "featuredTechniqueId": "sashimi-swordfish"
+    },
+    {
+      "givens": "000004000030000402050310900600005300085000710003100009001078090502000060000900000",
+      "solution": "879524631136789452254316978617895324985243716423167589341678295592431867768952143",
+      "effortScore": 211,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 47,
+        "hidden-single": 8,
+        "naked-triple": 1,
+        "block-elimination": 1,
+        "two-string-kite": 2,
+        "finned-x-wing": 1,
+        "hidden-unique-rectangle": 1,
+        "wxyz-wing": 3
+      },
+      "seed": "3202608243705",
+      "featuredTechniqueId": "hidden-unique-rectangle"
+    },
+    {
+      "givens": "050430000030000071600005000096100402001020600304009710000800007960000020000043090",
+      "solution": "157432968432968571689715243896157432571324689324689715243896157968571324715243896",
+      "effortScore": 206,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 13,
+        "block-elimination": 9,
+        "naked-pair": 2,
+        "hidden-pair": 1,
+        "xy-chain": 1,
+        "w-wing": 2,
+        "naked-single": 39
+      },
+      "seed": "3202608232644",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "000100200800050000009000030020009600074080120003500070060000500000090008007004000",
+      "solution": "746138259831952746259647831125479683974386125683521974468213597312795468597864312",
+      "effortScore": 210,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 18,
+        "block-elimination": 8,
+        "naked-pair": 1,
+        "hidden-pair": 1,
+        "naked-single": 40,
+        "hidden-unique-rectangle": 2,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608243999",
+      "featuredTechniqueId": "wxyz-wing"
+    },
+    {
+      "givens": "008010200014207000050900000000860400061000790005093000000009080000102570009080100",
+      "solution": "938614257614257938257938614793861425861425793425793861142579386386142579579386142",
+      "effortScore": 255,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 14,
+        "naked-single": 39,
+        "block-elimination": 5,
+        "naked-pair": 4,
+        "finned-x-wing": 1,
+        "finned-swordfish": 1,
+        "w-wing": 1,
+        "two-string-kite": 1,
+        "simple-coloring": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608243793",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "020005000000270010590004000430000005009000200700000034000600072040082000000100040",
+      "solution": "827915463364278519591364728436827195159436287782591634915643872643782951278159346",
+      "effortScore": 229,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 25,
+        "block-elimination": 4,
+        "naked-single": 32,
+        "finned-swordfish": 1,
+        "sashimi-swordfish": 1,
+        "w-wing": 2,
+        "xy-wing": 1
+      },
+      "seed": "3202608238777",
+      "featuredTechniqueId": "finned-swordfish"
+    },
+    {
+      "givens": "002043000700000540000900002001085009005000400200430700900006000084000006000850200",
+      "solution": "612543978798162543453978162341785629875629431269431785927316854584297316136854297",
+      "effortScore": 227,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 17,
+        "block-elimination": 8,
+        "naked-single": 38,
+        "two-string-kite": 1,
+        "hidden-unique-rectangle": 2,
+        "skyscraper": 1,
+        "naked-pair": 1,
+        "unique-rectangle": 1
+      },
+      "seed": "3202608232336",
+      "featuredTechniqueId": "unique-rectangle"
+    },
+    {
+      "givens": "090000630000060100070008005080000900700306008006000020800100070005030000027000050",
+      "solution": "198524637254763189673918245581472963742396518936851724869145372415237896327689451",
+      "effortScore": 269,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 23,
+        "naked-single": 34,
+        "block-elimination": 5,
+        "naked-pair": 1,
+        "w-wing": 2,
+        "wxyz-wing": 1,
+        "xy-chain": 2,
+        "two-string-kite": 1,
+        "x-wing": 1
+      },
+      "seed": "3202608230174",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "000000700030008562800060314900056000005801200000270006514080007398600040002000000",
+      "solution": "256314798431798562879562314927456831645831279183279456514983627398627145762145983",
+      "effortScore": 197,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 37,
+        "hidden-single": 12,
+        "block-elimination": 5,
+        "w-wing": 1,
+        "hidden-unique-rectangle": 2,
+        "wxyz-wing": 1,
+        "xy-wing": 1
+      },
+      "seed": "3202608242231",
+      "featuredTechniqueId": "w-wing"
+    },
+    {
+      "givens": "007360000600851040500007000405200000810000023000006504000500002050924001000013800",
+      "solution": "947362185632851749581497236475239618816745923329186574163578492758924361294613857",
+      "effortScore": 239,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 43,
+        "hidden-single": 8,
+        "block-elimination": 1,
+        "naked-pair": 1,
+        "skyscraper": 1,
+        "two-string-kite": 1,
+        "hidden-pair": 1,
+        "hidden-unique-rectangle": 1,
+        "xy-chain": 3,
+        "simple-coloring": 1
+      },
+      "seed": "4202608344226",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "060004020907000003000030400009028300600000009005190800004010000800000504020700080",
+      "solution": "563974128947281653218536497179628345682453719435197862754819236891362574326745981",
+      "effortScore": 243,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 41,
+        "hidden-single": 14,
+        "block-elimination": 7,
+        "two-string-kite": 2,
+        "finned-swordfish": 1,
+        "sashimi-swordfish": 1,
+        "w-wing": 1,
+        "wxyz-wing": 1,
+        "xy-wing": 1
+      },
+      "seed": "3202608233765",
+      "featuredTechniqueId": "sashimi-swordfish"
+    },
+    {
+      "givens": "008590007090006800003000020006450000030601090000037600020000100001900080800045900",
+      "solution": "418592367295376841673814529186459273732681495954237618329768154541923786867145932",
+      "effortScore": 235,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 41,
+        "hidden-single": 12,
+        "block-elimination": 1,
+        "two-string-kite": 1,
+        "xy-wing": 2,
+        "naked-triple": 1,
+        "hidden-unique-rectangle": 2,
+        "skyscraper": 1,
+        "wxyz-wing": 2
+      },
+      "seed": "3202608246357",
+      "featuredTechniqueId": "hidden-unique-rectangle"
+    },
+    {
+      "givens": "000010089000095320000203060070000290200746005015000070030401000048520000950060000",
+      "solution": "327614589461895327589273461674158293293746815815932674736481952148529736952367148",
+      "effortScore": 198,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 48,
+        "hidden-single": 2,
+        "naked-pair": 1,
+        "block-elimination": 1,
+        "xy-chain": 4,
+        "w-wing": 1,
+        "xy-wing": 1
+      },
+      "seed": "3202608233759",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "000680000000005000040070302910050060400301008020040013609010080000400000000067000",
+      "solution": "352684791791235846846179352913852467467391528528746913679513284135428679284967135",
+      "effortScore": 239,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 41,
+        "hidden-single": 14,
+        "block-elimination": 5,
+        "naked-pair": 1,
+        "two-string-kite": 1,
+        "x-wing": 1,
+        "hidden-pair": 1,
+        "naked-triple": 1,
+        "wxyz-wing": 3,
+        "hidden-unique-rectangle": 1
+      },
+      "seed": "3202608247004",
+      "featuredTechniqueId": "wxyz-wing"
+    },
+    {
+      "givens": "170003050000700800002400091400037500000000000006910007930002100004009000060100079",
+      "solution": "179823456645791823382456791491237568723568914856914237937682145514379682268145379",
+      "effortScore": 255,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 21,
+        "naked-single": 32,
+        "block-elimination": 4,
+        "finned-x-wing": 1,
+        "sashimi-swordfish": 1,
+        "w-wing": 2,
+        "simple-coloring": 1,
+        "wxyz-wing": 1,
+        "skyscraper": 1
+      },
+      "seed": "3202608248044",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "600030000080000900009700026000500201002903700508001000390007600006000080000060003",
+      "solution": "621439875785216934439785126943578261162943758578621349394857612216394587857162493",
+      "effortScore": 215,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 14,
+        "naked-single": 41,
+        "block-elimination": 3,
+        "finned-x-wing": 1,
+        "finned-swordfish": 1,
+        "sashimi-swordfish": 1,
+        "w-wing": 2,
+        "xy-wing": 1
+      },
+      "seed": "3202608240821",
+      "featuredTechniqueId": "finned-swordfish"
+    },
+    {
+      "givens": "806090503000208090400100000005820907080000030709015200000004001030602000904030802",
+      "solution": "826497513153268794497153628315826947682749135749315286268974351531682479974531862",
+      "effortScore": 184,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 41,
+        "hidden-single": 7,
+        "block-elimination": 2,
+        "naked-pair": 2,
+        "two-string-kite": 1,
+        "hidden-unique-rectangle": 1,
+        "wxyz-wing": 2,
+        "bivalue-universal-grave": 1
+      },
+      "seed": "3202608234009",
+      "featuredTechniqueId": "bivalue-universal-grave"
+    },
+    {
+      "givens": "005000060027006090600004008070030540000080000036090070700100004090700630060000200",
+      "solution": "945872163827316495613954728278631549459287316136495872782163954594728631361549287",
+      "effortScore": 252,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 48,
+        "hidden-single": 6,
+        "block-elimination": 3,
+        "naked-pair": 3,
+        "skyscraper": 1,
+        "two-string-kite": 1,
+        "finned-x-wing": 1,
+        "finned-swordfish": 2,
+        "xy-wing": 2,
+        "xy-chain": 1,
+        "hidden-pair": 1
+      },
+      "seed": "3202608235149",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "001050407000609000805020000160000090504000601070000045000070209000301000407060100",
+      "solution": "691853427742619358835724916163548792584297631279136845318475269926381574457962183",
+      "effortScore": 203,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 40,
+        "hidden-single": 13,
+        "block-elimination": 2,
+        "skyscraper": 1,
+        "x-wing": 1,
+        "w-wing": 1,
+        "hidden-unique-rectangle": 2,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608242368",
+      "featuredTechniqueId": "w-wing"
+    },
+    {
+      "givens": "020003090000005030000060204002001906609000308803700500301070000060400000040100060",
+      "solution": "524813697796245831138967254452381976679524318813796542381679425967452183245138769",
+      "effortScore": 213,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 48,
+        "hidden-single": 5,
+        "block-elimination": 3,
+        "hidden-pair": 2,
+        "two-string-kite": 1,
+        "xyz-wing": 1,
+        "simple-coloring": 1,
+        "hidden-unique-rectangle": 1,
+        "wxyz-wing": 2
+      },
+      "seed": "3202608236419",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "800000001005040602207005800000300408000706000301008000004200105706010900500000007",
+      "solution": "849672351135849672267135849672351498498726513351498726984267135726513984513984267",
+      "effortScore": 277,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 40,
+        "hidden-single": 13,
+        "block-elimination": 2,
+        "naked-pair": 2,
+        "finned-x-wing": 1,
+        "xy-wing": 1,
+        "two-string-kite": 4,
+        "sashimi-swordfish": 1,
+        "w-wing": 2,
+        "skyscraper": 1,
+        "hidden-pair": 1
+      },
+      "seed": "3202608243490",
+      "featuredTechniqueId": "sashimi-swordfish"
+    },
+    {
+      "givens": "040070013700003495000000870098700000500000006000004920027000000859200001430080060",
+      "solution": "945872613782613495163495872298736154514928736376154928627341589859267341431589267",
+      "effortScore": 159,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 45,
+        "hidden-single": 6,
+        "block-elimination": 6,
+        "hidden-pair": 1,
+        "hidden-unique-rectangle": 1,
+        "wxyz-wing": 2
+      },
+      "seed": "3202608248008",
+      "featuredTechniqueId": "hidden-unique-rectangle"
+    },
+    {
+      "givens": "200000000100089502080240360030092100800000006001630090016078020308920005000000003",
+      "solution": "245163987163789542789245361637892154892451736451637298516378429378924615924516873",
+      "effortScore": 297,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 14,
+        "naked-single": 35,
+        "block-elimination": 5,
+        "naked-pair": 2,
+        "skyscraper": 2,
+        "finned-x-wing": 2,
+        "w-wing": 3,
+        "xy-chain": 2,
+        "xy-wing": 1
+      },
+      "seed": "3202608236021",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "560800023001056048070001090005000030000060000040000900020600070480120500950007012",
+      "solution": "569874123231956748874231695695748231312569487748312956123695874487123569956487312",
+      "effortScore": 160,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 47,
+        "hidden-single": 3,
+        "block-elimination": 2,
+        "naked-pair": 1,
+        "naked-triple": 1,
+        "two-string-kite": 1,
+        "hidden-unique-rectangle": 1,
+        "wxyz-wing": 2
+      },
+      "seed": "3202608249322",
+      "featuredTechniqueId": "wxyz-wing"
+    },
+    {
+      "givens": "000070400789205000050300000107000030020000090030000804000006070000804265005030000",
+      "solution": "613978452789245613452361789197482536824653197536719824948526371371894265265137948",
+      "effortScore": 191,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 42,
+        "hidden-single": 13,
+        "block-elimination": 2,
+        "hidden-pair": 1,
+        "w-wing": 1,
+        "hidden-unique-rectangle": 1,
+        "simple-coloring": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608242811",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "040089060810026000000000100000061705000000000503890000008000000000610023050940080",
+      "solution": "745189362819326457236475198984261735621753849573894216168532974497618523352947681",
+      "effortScore": 199,
+      "hardestTechniqueId": "sashimi-swordfish",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 48,
+        "hidden-single": 7,
+        "block-elimination": 6,
+        "two-string-kite": 1,
+        "finned-swordfish": 1,
+        "sashimi-swordfish": 2,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608248014",
+      "featuredTechniqueId": "finned-swordfish"
+    },
+    {
+      "givens": "009020000200030070003000062034800620700206004062001790980000300040090006000010900",
+      "solution": "879625413256134879413987562134879625798256134562341798987562341341798256625413987",
+      "effortScore": 269,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 42,
+        "hidden-single": 9,
+        "block-elimination": 9,
+        "hidden-pair": 1,
+        "naked-triple": 1,
+        "skyscraper": 1,
+        "xy-wing": 1,
+        "hidden-unique-rectangle": 3,
+        "unique-rectangle": 1,
+        "xy-chain": 1
+      },
+      "seed": "3202608231308",
+      "featuredTechniqueId": "unique-rectangle"
+    },
+    {
+      "givens": "504000200806100000001040000000021400023405860009670000000050600000006301008000904",
+      "solution": "594867213876132549231549786687321495123495867459678132312954678945786321768213954",
+      "effortScore": 253,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 41,
+        "hidden-single": 12,
+        "block-elimination": 3,
+        "hidden-pair": 1,
+        "w-wing": 2,
+        "wxyz-wing": 2,
+        "xy-chain": 3
+      },
+      "seed": "3202608230266",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "800300070060000590000640000300076004007000900200190005000024000083000040070001009",
+      "solution": "821359476764218593935647182319576824657482931248193765596724318183965247472831659",
+      "effortScore": 205,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 41,
+        "hidden-single": 14,
+        "block-elimination": 6,
+        "hidden-pair": 1,
+        "naked-triple": 1,
+        "hidden-unique-rectangle": 1,
+        "sashimi-x-wing": 1,
+        "w-wing": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608242471",
+      "featuredTechniqueId": "w-wing"
+    },
+    {
+      "givens": "010040500000200300000090040001604057680020039250109600020010000009008000008070010",
+      "solution": "913846572846257391572391846391684257684725139257139684725913468139468725468572913",
+      "effortScore": 268,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 46,
+        "hidden-single": 6,
+        "block-elimination": 2,
+        "naked-pair": 1,
+        "xy-wing": 1,
+        "hidden-unique-rectangle": 2,
+        "simple-coloring": 1,
+        "hidden-triple": 1,
+        "skyscraper": 1,
+        "two-string-kite": 2,
+        "x-wing": 1,
+        "finned-x-wing": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "4202608266900",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "702006805080700006600048000003085900400000001009360500000610008800002060306800702",
+      "solution": "792136845584729316631548279163485927458297631279361584927613458845972163316854792",
+      "effortScore": 247,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 10,
+        "naked-single": 39,
+        "naked-pair": 4,
+        "two-string-kite": 2,
+        "x-wing": 2,
+        "hidden-pair": 2,
+        "block-elimination": 2,
+        "sashimi-swordfish": 2,
+        "w-wing": 1
+      },
+      "seed": "3202608249661",
+      "featuredTechniqueId": "sashimi-swordfish"
+    },
+    {
+      "givens": "000603002080010030600400701100086200040000060008250003306009007090070010500301000",
+      "solution": "751693482482715639639428751173986245245137968968254173316849527894572316527361894",
+      "effortScore": 161,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 45,
+        "hidden-single": 6,
+        "block-elimination": 1,
+        "skyscraper": 1,
+        "xy-wing": 1,
+        "w-wing": 1,
+        "hidden-unique-rectangle": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608242580",
+      "featuredTechniqueId": "hidden-unique-rectangle"
+    },
+    {
+      "givens": "000100000769200080100060502500000370900020004016000005607090008050007293000001000",
+      "solution": "235184967769235481184769532528416379973528614416973825647392158851647293392851746",
+      "effortScore": 238,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 38,
+        "hidden-single": 14,
+        "block-elimination": 3,
+        "naked-pair": 2,
+        "two-string-kite": 1,
+        "finned-swordfish": 2,
+        "xy-wing": 1,
+        "xy-chain": 1,
+        "naked-triple": 1,
+        "swordfish": 1
+      },
+      "seed": "3202608253191",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "009810000000006400000070001008300094700000006230004800500020000002900000000081300",
+      "solution": "479815623815236479623479581158362794794158236236794815581623947362947158947581362",
+      "effortScore": 219,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 14,
+        "naked-single": 43,
+        "block-elimination": 4,
+        "two-string-kite": 1,
+        "finned-x-wing": 1,
+        "xyz-wing": 1,
+        "w-wing": 1,
+        "naked-pair": 1,
+        "hidden-unique-rectangle": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608242623",
+      "featuredTechniqueId": "wxyz-wing"
+    },
+    {
+      "givens": "000902700000000030017050009204010580061805940035090106500020610070000000009701000",
+      "solution": "358942761942176835617358429294617583761835942835294176583429617176583294429761358",
+      "effortScore": 201,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 37,
+        "hidden-single": 12,
+        "block-elimination": 6,
+        "simple-coloring": 1,
+        "wxyz-wing": 2,
+        "naked-pair": 1,
+        "xy-wing": 2
+      },
+      "seed": "3202608236903",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "007056039005030008400200000800500300094000150006004007000005003500040800940720500",
+      "solution": "287156439615439728439287615872561394394872156156394287728615943561943872943728561",
+      "effortScore": 233,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 10,
+        "block-elimination": 5,
+        "naked-single": 41,
+        "two-string-kite": 2,
+        "x-wing": 2,
+        "finned-swordfish": 1,
+        "naked-pair": 1,
+        "xyz-wing": 1,
+        "w-wing": 1,
+        "swordfish": 1
+      },
+      "seed": "3202608236189",
+      "featuredTechniqueId": "swordfish"
+    },
+    {
+      "givens": "601000500305009008080000069806400095000000000950001402260000010500900806009000704",
+      "solution": "691248537375169248482537169816472395724395681953681472268754913547913826139826754",
+      "effortScore": 183,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 41,
+        "hidden-single": 10,
+        "block-elimination": 4,
+        "naked-pair": 1,
+        "unique-rectangle": 1,
+        "w-wing": 3
+      },
+      "seed": "3202608236758",
+      "featuredTechniqueId": "unique-rectangle"
+    },
+    {
+      "givens": "600400000001000560090050084000090008003201900700030000310020090056000200000009001",
+      "solution": "635418729841972563297356184124697358583241976769835412318724695956183247472569831",
+      "effortScore": 199,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 43,
+        "hidden-single": 12,
+        "block-elimination": 1,
+        "two-string-kite": 2,
+        "wxyz-wing": 2,
+        "naked-pair": 3,
+        "xy-chain": 1
+      },
+      "seed": "3202608230540",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "009206800042003000180005000020000005831090624700000080000400038000100590008709400",
+      "solution": "579246813642813759183975246426381975831597624795624381957462138264138597318759462",
+      "effortScore": 204,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 47,
+        "hidden-single": 3,
+        "block-elimination": 2,
+        "hidden-triple": 1,
+        "two-string-kite": 1,
+        "xy-wing": 1,
+        "xyz-wing": 1,
+        "w-wing": 1,
+        "hidden-unique-rectangle": 1,
+        "wxyz-wing": 2
+      },
+      "seed": "3202608242901",
+      "featuredTechniqueId": "w-wing"
+    },
+    {
+      "givens": "000271004000400030050003010805000000140000093000000608030900040080006000900784000",
+      "solution": "693271584271458936458693712865329471147865293329147658536912847784536129912784365",
+      "effortScore": 233,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 15,
+        "block-elimination": 4,
+        "hidden-pair": 2,
+        "two-string-kite": 1,
+        "hidden-unique-rectangle": 2,
+        "simple-coloring": 1,
+        "x-wing": 1,
+        "xy-wing": 1,
+        "naked-single": 40
+      },
+      "seed": "4202608256693",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "602040007900605000014007000065208009000409000400306120000700850000502004500090603",
+      "solution": "652841397973625481814937265365218749281479536497356128149763852736582914528194673",
+      "effortScore": 183,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 14,
+        "block-elimination": 3,
+        "two-string-kite": 2,
+        "naked-single": 35,
+        "sashimi-swordfish": 1,
+        "w-wing": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608244138",
+      "featuredTechniqueId": "sashimi-swordfish"
+    },
+    {
+      "givens": "030001092009050006017000000001490000820000049000082500000000760100040900470200050",
+      "solution": "538761492249853176617924385751496238823175649964382517392518764185647923476239851",
+      "effortScore": 229,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 38,
+        "hidden-single": 15,
+        "block-elimination": 4,
+        "naked-pair": 1,
+        "hidden-pair": 1,
+        "two-string-kite": 1,
+        "x-wing": 1,
+        "w-wing": 2,
+        "hidden-unique-rectangle": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608244139",
+      "featuredTechniqueId": "hidden-unique-rectangle"
+    },
+    {
+      "givens": "000820000002315900300000007040000501010030090709000030400000008007453200000078000",
+      "solution": "964827315872315946351946827643792581518634792729581634435269178187453269296178453",
+      "effortScore": 300,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 13,
+        "block-elimination": 5,
+        "hidden-pair": 2,
+        "hidden-triple": 1,
+        "x-wing": 2,
+        "wxyz-wing": 2,
+        "xy-wing": 1,
+        "xy-chain": 4,
+        "naked-single": 41
+      },
+      "seed": "3202608230735",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "408760000700321000020000000002000071549000238170000900000000010000217009000083406",
+      "solution": "498765123765321894321498567832549671549176238176832945983654712654217389217983456",
+      "effortScore": 245,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 40,
+        "hidden-single": 11,
+        "block-elimination": 3,
+        "naked-pair": 1,
+        "finned-x-wing": 1,
+        "w-wing": 1,
+        "naked-triple": 1,
+        "xy-wing": 2,
+        "skyscraper": 1,
+        "hidden-unique-rectangle": 1,
+        "wxyz-wing": 2
+      },
+      "seed": "3202608245405",
+      "featuredTechniqueId": "wxyz-wing"
+    },
+    {
+      "givens": "000000006000806591608050400300095000020000060000120003004060102215408000900000000",
+      "solution": "159247386742836591638951427387695214421783965596124873874369152215478639963512748",
+      "effortScore": 185,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 40,
+        "hidden-single": 13,
+        "block-elimination": 2,
+        "two-string-kite": 1,
+        "x-wing": 1,
+        "w-wing": 2,
+        "simple-coloring": 1
+      },
+      "seed": "4202608298527",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "000075006000600009830940000090000603070000040603000050000029075400001000500830000",
+      "solution": "942175836751683429836942517294517683175368942683294751368429175429751368517836294",
+      "effortScore": 213,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 45,
+        "hidden-single": 10,
+        "block-elimination": 4,
+        "naked-pair": 3,
+        "skyscraper": 1,
+        "hidden-pair": 1,
+        "xy-wing": 1,
+        "swordfish": 1,
+        "w-wing": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608230806",
+      "featuredTechniqueId": "swordfish"
+    },
+    {
+      "givens": "405900032009000047030040100060007008000010000900600050001030070320000800750008306",
+      "solution": "475981632189362547632745189263457918547819263918623754891236475326574891754198326",
+      "effortScore": 331,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 45,
+        "hidden-single": 6,
+        "block-elimination": 2,
+        "two-string-kite": 1,
+        "xyz-wing": 2,
+        "hidden-pair": 3,
+        "w-wing": 1,
+        "naked-pair": 2,
+        "skyscraper": 2,
+        "wxyz-wing": 2,
+        "simple-coloring": 1,
+        "xy-chain": 1,
+        "x-wing": 1,
+        "bivalue-universal-grave": 1
+      },
+      "seed": "3202608250202",
+      "featuredTechniqueId": "bivalue-universal-grave"
+    },
+    {
+      "givens": "100000005090507000000200360500804100200090007001706008069005000000102070300000004",
+      "solution": "128963745693547812457218369576824193284391657931756428769485231845132976312679584",
+      "effortScore": 180,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 41,
+        "hidden-single": 13,
+        "block-elimination": 3,
+        "naked-pair": 1,
+        "hidden-pair": 1,
+        "hidden-unique-rectangle": 1,
+        "xy-chain": 2
+      },
+      "seed": "3202608236145",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "800900100090070082010480000002600010500000008070008600000013020240060070007004009",
+      "solution": "824956137695371482713482956482695713569137248371248695956713824248569371137824569",
+      "effortScore": 189,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 15,
+        "naked-single": 38,
+        "block-elimination": 3,
+        "sashimi-x-wing": 1,
+        "xy-wing": 1,
+        "w-wing": 1,
+        "hidden-unique-rectangle": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608245414",
+      "featuredTechniqueId": "w-wing"
+    },
+    {
+      "givens": "080402300391500000002090000008100050000000000030009200000010900000005614004903020",
+      "solution": "587462391391587462462391587248136759759248136136759248825614973973825614614973825",
+      "effortScore": 269,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 18,
+        "block-elimination": 5,
+        "naked-pair": 3,
+        "naked-single": 37,
+        "two-string-kite": 1,
+        "x-wing": 1,
+        "finned-x-wing": 1,
+        "simple-coloring": 2,
+        "w-wing": 1,
+        "xyz-wing": 1
+      },
+      "seed": "4202608331071",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "309002500400560901800000000020605000000000000000901040000000003901047006005300402",
+      "solution": "319472568472568931856193724724685319193724685568931247247856193931247856685319472",
+      "effortScore": 203,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 40,
+        "hidden-single": 15,
+        "hidden-pair": 1,
+        "block-elimination": 2,
+        "skyscraper": 1,
+        "sashimi-swordfish": 1,
+        "w-wing": 2,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608247685",
+      "featuredTechniqueId": "sashimi-swordfish"
+    },
+    {
+      "givens": "000900001640020005001008460800000130310000042092000006064300700100050093900007000",
+      "solution": "785964321649123875231578469856249137317685942492731586564392718178456293923817654",
+      "effortScore": 183,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 45,
+        "hidden-single": 6,
+        "block-elimination": 4,
+        "naked-pair": 3,
+        "xy-wing": 1,
+        "w-wing": 1,
+        "hidden-unique-rectangle": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608246622",
+      "featuredTechniqueId": "hidden-unique-rectangle"
+    },
+    {
+      "givens": "700000239000640050500900000009300007000704000400008600000009002020051000983000004",
+      "solution": "764185239392647851518923476859362147236714985471598623145839762627451398983276514",
+      "effortScore": 231,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 40,
+        "hidden-single": 15,
+        "block-elimination": 4,
+        "hidden-pair": 2,
+        "xyz-wing": 2,
+        "wxyz-wing": 1,
+        "skyscraper": 1,
+        "xy-chain": 2
+      },
+      "seed": "3202608231355",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "800035002009100000020008093000280000904000708000059000490500060000004300300670009",
+      "solution": "847935612539126874621748593163287945954361728782459136498513267276894351315672489",
+      "effortScore": 237,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 41,
+        "hidden-single": 12,
+        "block-elimination": 6,
+        "naked-pair": 2,
+        "naked-triple": 2,
+        "skyscraper": 1,
+        "hidden-unique-rectangle": 1,
+        "wxyz-wing": 2,
+        "w-wing": 1
+      },
+      "seed": "3202608246663",
+      "featuredTechniqueId": "wxyz-wing"
+    },
+    {
+      "givens": "000100082150006000000900005009500006006070100500008400200004000000600094790005000",
+      "solution": "947153682153826947682947315479531826826479153531268479268794531315682794794315268",
+      "effortScore": 254,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 23,
+        "block-elimination": 6,
+        "two-string-kite": 1,
+        "x-wing": 1,
+        "naked-single": 33,
+        "xyz-wing": 1,
+        "w-wing": 2,
+        "simple-coloring": 1,
+        "xy-wing": 1
+      },
+      "seed": "4202608351729",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "920530000050100000008009400260000084004602500530000067002400600000003040000016092",
+      "solution": "926534718453187926718269453267395184184672539539841267392458671671923845845716392",
+      "effortScore": 233,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 14,
+        "block-elimination": 3,
+        "hidden-pair": 1,
+        "xy-wing": 2,
+        "naked-single": 37,
+        "swordfish": 1,
+        "w-wing": 3,
+        "x-wing": 1,
+        "naked-pair": 1
+      },
+      "seed": "3202608238106",
+      "featuredTechniqueId": "swordfish"
+    },
+    {
+      "givens": "010000000030015800800200090007300009001607300200001600050008002008430010000000060",
+      "solution": "915876243432915876876243591687324159591687324243591687159768432768432915324159768",
+      "effortScore": 227,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 17,
+        "block-elimination": 8,
+        "naked-single": 38,
+        "two-string-kite": 1,
+        "hidden-unique-rectangle": 2,
+        "skyscraper": 1,
+        "naked-pair": 1,
+        "unique-rectangle": 1
+      },
+      "seed": "3202608232336",
+      "featuredTechniqueId": "unique-rectangle"
+    },
+    {
+      "givens": "000000001490508003070490000000600035080000010730002000000049050300107049800000000",
+      "solution": "568273491491568273273491568912684735684735912735912684127849356356127849849356127",
+      "effortScore": 325,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 12,
+        "block-elimination": 6,
+        "hidden-pair": 2,
+        "two-string-kite": 2,
+        "xy-chain": 4,
+        "w-wing": 1,
+        "wxyz-wing": 1,
+        "naked-single": 43,
+        "naked-pair": 2,
+        "naked-triple": 1,
+        "finned-x-wing": 1
+      },
+      "seed": "3202608230718",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "043510000500006040000700005971000083084000250650000179400007000030200004000068730",
+      "solution": "743519628519826347826743915971652483384971256652384179468137592137295864295468731",
+      "effortScore": 251,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 42,
+        "hidden-single": 7,
+        "block-elimination": 2,
+        "hidden-pair": 1,
+        "skyscraper": 2,
+        "w-wing": 1,
+        "xyz-wing": 1,
+        "hidden-unique-rectangle": 3,
+        "sashimi-x-wing": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608246859",
+      "featuredTechniqueId": "w-wing"
+    },
+    {
+      "givens": "060870209290006080700020100070200001020000070100008090002030008040500016603087020",
+      "solution": "361874259295316487784925163478259631529163874136748592952631748847592316613487925",
+      "effortScore": 179,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 32,
+        "hidden-single": 17,
+        "block-elimination": 2,
+        "naked-pair": 2,
+        "simple-coloring": 1,
+        "w-wing": 2
+      },
+      "seed": "7202608230395",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "008000006050004080000001375000015009070030040600840000712300000040100050900000700",
+      "solution": "128573496357694182469281375284715639571936248693842517712359864846127953935468721",
+      "effortScore": 252,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 19,
+        "naked-single": 35,
+        "block-elimination": 5,
+        "two-string-kite": 1,
+        "xyz-wing": 1,
+        "w-wing": 3,
+        "sashimi-swordfish": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608247903",
+      "featuredTechniqueId": "sashimi-swordfish"
+    },
+    {
+      "givens": "500007003000000740490600000000079020040000010020180000000002081015000000600800007",
+      "solution": "581947263263518749497623158158479326749236815326185974974362581815794632632851497",
+      "effortScore": 189,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 53,
+        "hidden-single": 4,
+        "block-elimination": 3,
+        "hidden-pair": 1,
+        "xyz-wing": 1,
+        "w-wing": 1,
+        "xy-wing": 1,
+        "naked-pair": 1,
+        "hidden-unique-rectangle": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608246952",
+      "featuredTechniqueId": "hidden-unique-rectangle"
+    },
+    {
+      "givens": "500008000070050041008370006080003562000000000625100090900025100840030020000800007",
+      "solution": "562418379379256841418379256184793562793562418625184793937625184841937625256841937",
+      "effortScore": 159,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 43,
+        "hidden-single": 8,
+        "block-elimination": 3,
+        "xyz-wing": 1,
+        "wxyz-wing": 2,
+        "xy-chain": 1
+      },
+      "seed": "3202608231624",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "900013200030008090400700000000160030024000160050032000000001004040800070006350009",
+      "solution": "967513248135248796482796513879165432324987165651432987298671354543829671716354829",
+      "effortScore": 205,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 42,
+        "hidden-single": 11,
+        "block-elimination": 2,
+        "skyscraper": 1,
+        "two-string-kite": 3,
+        "w-wing": 1,
+        "hidden-unique-rectangle": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608247018",
+      "featuredTechniqueId": "wxyz-wing"
+    },
+    {
+      "givens": "007009800300008070006100030100003020800704009090800001020001500030600007001300200",
+      "solution": "417539862359268174286147935174953628862714359593826741628471593935682417741395286",
+      "effortScore": 183,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 14,
+        "naked-single": 39,
+        "block-elimination": 2,
+        "hidden-pair": 3,
+        "simple-coloring": 1,
+        "w-wing": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608241074",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "080003004500706800400000030307060900000537000008010503010000008009105007700600050",
+      "solution": "981253764523746819476891235357468921192537486648912573215374698869125347734689152",
+      "effortScore": 226,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 16,
+        "naked-single": 36,
+        "block-elimination": 6,
+        "naked-pair": 2,
+        "two-string-kite": 1,
+        "xyz-wing": 1,
+        "swordfish": 1,
+        "hidden-pair": 1,
+        "w-wing": 2
+      },
+      "seed": "3202608239566",
+      "featuredTechniqueId": "swordfish"
+    },
+    {
+      "givens": "900301006380002004000040100005009380400803001073600900004090000100200079700106005",
+      "solution": "947381256381562794562947138615429387429873561873615942254798613136254879798136425",
+      "effortScore": 186,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 40,
+        "hidden-single": 8,
+        "block-elimination": 2,
+        "naked-pair": 2,
+        "two-string-kite": 1,
+        "hidden-unique-rectangle": 1,
+        "wxyz-wing": 2,
+        "bivalue-universal-grave": 1
+      },
+      "seed": "3202608234009",
+      "featuredTechniqueId": "bivalue-universal-grave"
+    },
+    {
+      "givens": "640301050039000000570060000800400190000000000013005002000070024000000930020903075",
+      "solution": "642391758139857246578264319857426193264139587913785462391578624785642931426913875",
+      "effortScore": 249,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 13,
+        "naked-single": 40,
+        "block-elimination": 5,
+        "naked-pair": 1,
+        "xyz-wing": 1,
+        "w-wing": 1,
+        "xy-chain": 2,
+        "xy-wing": 4
+      },
+      "seed": "3202608238421",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "060900010000600830083000750004070080000204000050080200075000120012005000030002060",
+      "solution": "567938412241657839983421756124576983398214675756389241675893124412765398839142567",
+      "effortScore": 143,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 49,
+        "hidden-single": 4,
+        "block-elimination": 2,
+        "naked-pair": 1,
+        "w-wing": 1,
+        "hidden-unique-rectangle": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608248033",
+      "featuredTechniqueId": "w-wing"
+    },
+    {
+      "givens": "000040520000100700000205006807000000190786052000000608500902000006008000029070000",
+      "solution": "631847529952163784478295316867524931193786452245319678584932167716458293329671845",
+      "effortScore": 262,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 18,
+        "block-elimination": 6,
+        "naked-pair": 1,
+        "hidden-pair": 1,
+        "finned-x-wing": 1,
+        "w-wing": 2,
+        "wxyz-wing": 1,
+        "simple-coloring": 1,
+        "sashimi-x-wing": 1,
+        "naked-single": 36,
+        "x-wing": 1
+      },
+      "seed": "4202608303730",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "500800063000000108810300070306400000007901300000002407090003045705000000630005001",
+      "solution": "574819263263574198819326574326457819457981326981632457198263745745198632632745981",
+      "effortScore": 269,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 18,
+        "block-elimination": 5,
+        "naked-pair": 1,
+        "skyscraper": 1,
+        "w-wing": 4,
+        "naked-single": 33,
+        "sashimi-swordfish": 1,
+        "two-string-kite": 1,
+        "xy-wing": 1
+      },
+      "seed": "3202608250943",
+      "featuredTechniqueId": "sashimi-swordfish"
+    },
+    {
+      "givens": "401008060000400003000000241010060900090801050006040080962000000100007000070900408",
+      "solution": "421738569659412873783695241817563924294871356536249187962184735148357692375926418",
+      "effortScore": 259,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 21,
+        "block-elimination": 5,
+        "naked-single": 32,
+        "naked-pair": 1,
+        "w-wing": 1,
+        "hidden-unique-rectangle": 1,
+        "two-string-kite": 2,
+        "skyscraper": 2,
+        "wxyz-wing": 1,
+        "xy-wing": 1
+      },
+      "seed": "3202608248800",
+      "featuredTechniqueId": "hidden-unique-rectangle"
+    },
+    {
+      "givens": "013900000000200360000061040100000200500000009008000003070130000089007000000004750",
+      "solution": "613948527894275361752361948136489275527613489948752613275136894489527136361894752",
+      "effortScore": 241,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 17,
+        "naked-single": 40,
+        "block-elimination": 7,
+        "hidden-pair": 2,
+        "xy-chain": 3,
+        "xy-wing": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608231770",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "079000400052410000000067080300000100040000070008000009060790000000021340005000790",
+      "solution": "679285413852413967134967285396872154541639872728154639463798521987521346215346798",
+      "effortScore": 203,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 37,
+        "hidden-single": 18,
+        "block-elimination": 3,
+        "two-string-kite": 1,
+        "w-wing": 1,
+        "hidden-unique-rectangle": 1,
+        "wxyz-wing": 2
+      },
+      "seed": "3202608249907",
+      "featuredTechniqueId": "wxyz-wing"
+    },
+    {
+      "givens": "900000000000000105450027008500240700020678050007095002100450067603000000000000009",
+      "solution": "986514273732869145451327698519243786324678951867195432198452367673981524245736819",
+      "effortScore": 246,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 45,
+        "hidden-single": 7,
+        "naked-pair": 2,
+        "skyscraper": 4,
+        "two-string-kite": 1,
+        "simple-coloring": 1,
+        "naked-triple": 1,
+        "xy-wing": 1,
+        "w-wing": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "4202608338187",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "000100060000300508600040009080000000120607054000000010500090007306005000010003000",
+      "solution": "854129763291376548637548129485912376129637854763854912548291637376485291912763485",
+      "effortScore": 195,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 33,
+        "hidden-single": 24,
+        "block-elimination": 4,
+        "naked-pair": 1,
+        "swordfish": 1,
+        "finned-swordfish": 1,
+        "w-wing": 1
+      },
+      "seed": "3202608244834",
+      "featuredTechniqueId": "swordfish"
+    },
+    {
+      "givens": "609207051020005086001900300000500009000000000900003000006002100230100090410609702",
+      "solution": "689237451723415986541968327372541869154896273968723514896372145237154698415689732",
+      "effortScore": 183,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 41,
+        "hidden-single": 10,
+        "block-elimination": 4,
+        "naked-pair": 1,
+        "unique-rectangle": 1,
+        "w-wing": 3
+      },
+      "seed": "3202608236758",
+      "featuredTechniqueId": "unique-rectangle"
+    },
+    {
+      "givens": "102078040000001600007540000608000710000000000071000205000064100005800000090150807",
+      "solution": "132678549954321678867549321648295713529713486371486295783964152215837964496152837",
+      "effortScore": 295,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 40,
+        "hidden-single": 13,
+        "naked-pair": 4,
+        "x-wing": 2,
+        "block-elimination": 5,
+        "xy-wing": 3,
+        "xyz-wing": 1,
+        "wxyz-wing": 1,
+        "xy-chain": 2,
+        "two-string-kite": 1
+      },
+      "seed": "3202608232827",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "000930070900060104000500030070000003015000620800000010040009000607010009080027000",
+      "solution": "154938276938762154762541938276154893415893627893276415541389762627415389389627541",
+      "effortScore": 323,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 15,
+        "naked-single": 40,
+        "block-elimination": 4,
+        "naked-pair": 2,
+        "finned-x-wing": 1,
+        "xy-wing": 3,
+        "hidden-unique-rectangle": 1,
+        "two-string-kite": 1,
+        "x-wing": 2,
+        "w-wing": 2,
+        "hidden-pair": 1,
+        "xyz-wing": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "7202608232307",
+      "featuredTechniqueId": "w-wing"
+    },
+    {
+      "givens": "000000302003600085580000169008500003020908050700006800815000036630005200402000000",
+      "solution": "961857342243691785587423169198574623326918457754236891815742936639185274472369518",
+      "effortScore": 257,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 12,
+        "block-elimination": 3,
+        "x-wing": 1,
+        "two-string-kite": 2,
+        "naked-pair": 3,
+        "simple-coloring": 2,
+        "naked-single": 37,
+        "xy-chain": 1,
+        "hidden-pair": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608233344",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "100006790080000001009045600504600000000010000000003105002370500700000080051800007",
+      "solution": "145286793286937451379145628514628379937514862628793145862379514793451286451862937",
+      "effortScore": 228,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 34,
+        "hidden-single": 20,
+        "block-elimination": 5,
+        "naked-pair": 1,
+        "skyscraper": 1,
+        "xy-wing": 1,
+        "sashimi-swordfish": 2,
+        "hidden-pair": 1,
+        "w-wing": 1
+      },
+      "seed": "3202608251939",
+      "featuredTechniqueId": "sashimi-swordfish"
+    },
+    {
+      "givens": "060420700700308020000000803000840510000000000019036000406000000090503006005084090",
+      "solution": "863429751751368924924157863637842519248915637519736248486291375192573486375684192",
+      "effortScore": 235,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 42,
+        "hidden-single": 11,
+        "block-elimination": 3,
+        "naked-pair": 1,
+        "finned-x-wing": 2,
+        "hidden-unique-rectangle": 3,
+        "wxyz-wing": 2
+      },
+      "seed": "3202608231455",
+      "featuredTechniqueId": "hidden-unique-rectangle"
+    },
+    {
+      "givens": "840901002000060400602000000028300000000196000000008340000000607009010000100804039",
+      "solution": "843951762591762483672483951728345196435196278916278345284539617359617824167824539",
+      "effortScore": 200,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 18,
+        "naked-single": 36,
+        "two-string-kite": 1,
+        "xyz-wing": 1,
+        "w-wing": 2,
+        "x-wing": 1,
+        "xy-chain": 1
+      },
+      "seed": "3202608238677",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "054000100100000268008100000000500040600902001030007000000005800876000005005000320",
+      "solution": "754268193193754268268193754982531647647982531531647982329415876876329415415876329",
+      "effortScore": 179,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 42,
+        "hidden-single": 13,
+        "block-elimination": 3,
+        "hidden-pair": 2,
+        "w-wing": 1,
+        "wxyz-wing": 2,
+        "naked-pair": 1
+      },
+      "seed": "3202608230257",
+      "featuredTechniqueId": "wxyz-wing"
+    },
+    {
+      "givens": "001027030309400000050000100092043050000000000010750280005000070000004502060290800",
+      "solution": "641527938389461725257839164892143657576982341413756289925318476138674592764295813",
+      "effortScore": 333,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 11,
+        "block-elimination": 3,
+        "naked-pair": 3,
+        "naked-single": 42,
+        "skyscraper": 1,
+        "naked-triple": 1,
+        "two-string-kite": 2,
+        "sashimi-x-wing": 1,
+        "finned-swordfish": 1,
+        "sashimi-swordfish": 1,
+        "finned-jellyfish": 1,
+        "hidden-unique-rectangle": 1,
+        "simple-coloring": 2
+      },
+      "seed": "4202608291816",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "008001305030000709000005000052804070000090000090502640000400000907000060806700200",
+      "solution": "468971325235648719179325486352864971684197532791532648523486197917253864846719253",
+      "effortScore": 200,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 35,
+        "hidden-single": 19,
+        "block-elimination": 6,
+        "hidden-pair": 1,
+        "skyscraper": 1,
+        "swordfish": 1,
+        "w-wing": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608239174",
+      "featuredTechniqueId": "swordfish"
+    },
+    {
+      "givens": "013000005000390020700005000060039007090000010200180040000700002020018000400000190",
+      "solution": "913274685658391724742865931861439257394527816275186349189743562526918473437652198",
+      "effortScore": 227,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 17,
+        "block-elimination": 8,
+        "naked-single": 38,
+        "two-string-kite": 1,
+        "hidden-unique-rectangle": 2,
+        "skyscraper": 1,
+        "naked-pair": 1,
+        "unique-rectangle": 1
+      },
+      "seed": "3202608232336",
+      "featuredTechniqueId": "unique-rectangle"
+    },
+    {
+      "givens": "000049000030560000000800510001000760300050002057000900016008000000012080000370000",
+      "solution": "165249873738561294942837516421983765389756142657124938216498357573612489894375621",
+      "effortScore": 264,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 45,
+        "hidden-single": 11,
+        "block-elimination": 5,
+        "hidden-pair": 3,
+        "finned-x-wing": 1,
+        "w-wing": 1,
+        "wxyz-wing": 1,
+        "xy-wing": 1,
+        "xy-chain": 3
+      },
+      "seed": "3202608231386",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "900800075000007000100030860600000420013000650092000001079040006000300000240001007",
+      "solution": "934826175826157943157934862685713429713492658492685731379248516561379284248561397",
+      "effortScore": 201,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 15,
+        "block-elimination": 6,
+        "wxyz-wing": 1,
+        "naked-pair": 2,
+        "w-wing": 2,
+        "skyscraper": 1,
+        "naked-single": 38
+      },
+      "seed": "3202608230886",
+      "featuredTechniqueId": "w-wing"
+    },
+    {
+      "givens": "080504000100007490900000008060030200001402900002050030600000009023900001000105070",
+      "solution": "287594613136827495954316728569731284371482956842659137615273849723948561498165372",
+      "effortScore": 375,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 9,
+        "block-elimination": 7,
+        "hidden-pair": 7,
+        "xyz-wing": 2,
+        "hidden-unique-rectangle": 1,
+        "simple-coloring": 2,
+        "skyscraper": 1,
+        "naked-single": 44,
+        "two-string-kite": 3,
+        "finned-x-wing": 1,
+        "xy-wing": 1,
+        "xy-chain": 1
+      },
+      "seed": "4202608323057",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "500020000020803900800000260030005607000761000701900050017000006002307090000050003",
+      "solution": "594126738126873945873594261938245617245761389761938452317489526652317894489652173",
+      "effortScore": 166,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 18,
+        "naked-single": 34,
+        "block-elimination": 3,
+        "sashimi-swordfish": 1,
+        "w-wing": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608249431",
+      "featuredTechniqueId": "sashimi-swordfish"
+    },
+    {
+      "givens": "490600000200003000680010000060001300007000800009500020000020034000900005000006012",
+      "solution": "493685271271493568685712493568271349127349856349568127856127934712934685934856712",
+      "effortScore": 187,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 7,
+        "naked-single": 50,
+        "block-elimination": 9,
+        "hidden-pair": 1,
+        "hidden-unique-rectangle": 2,
+        "xy-chain": 1
+      },
+      "seed": "3202608243305",
+      "featuredTechniqueId": "hidden-unique-rectangle"
+    },
+    {
+      "givens": "000700805047050300800600000500070020070204080090060007000006002001080650605007000",
+      "solution": "316742895247958361859613274568371429173294586492865137984536712721489653635127948",
+      "effortScore": 431,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 12,
+        "block-elimination": 11,
+        "naked-pair": 1,
+        "naked-single": 41,
+        "naked-triple": 1,
+        "skyscraper": 1,
+        "two-string-kite": 1,
+        "finned-x-wing": 1,
+        "wxyz-wing": 5,
+        "hidden-pair": 1,
+        "w-wing": 1,
+        "xy-chain": 5
+      },
+      "seed": "3202608232039",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "008309060000070014000400000905000080103000406070000509000005000250010000040803600",
+      "solution": "418329765392576814567481293925647381183952476674138529839265147256714938741893652",
+      "effortScore": 189,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 42,
+        "hidden-single": 13,
+        "block-elimination": 6,
+        "naked-pair": 1,
+        "two-string-kite": 1,
+        "w-wing": 1,
+        "wxyz-wing": 2
+      },
+      "seed": "3202608230993",
+      "featuredTechniqueId": "wxyz-wing"
+    },
+    {
+      "givens": "007080002080310000000007900670000000029603850000000073006200000000031040700040200",
+      "solution": "467985312985312467312467985673854129129673854854129673546298731298731546731546298",
+      "effortScore": 299,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 41,
+        "hidden-single": 14,
+        "block-elimination": 4,
+        "skyscraper": 1,
+        "sashimi-x-wing": 1,
+        "w-wing": 2,
+        "two-string-kite": 2,
+        "hidden-unique-rectangle": 3,
+        "simple-coloring": 1
+      },
+      "seed": "3202608231420",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "500002800000000500094600070060207904900060007702904050020008610001000000009100003",
+      "solution": "516372849273849561894615372165237984948561237732984156327498615651723498489156723",
+      "effortScore": 216,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 15,
+        "block-elimination": 2,
+        "naked-single": 37,
+        "skyscraper": 1,
+        "swordfish": 1,
+        "w-wing": 2,
+        "xy-wing": 1,
+        "finned-x-wing": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608241065",
+      "featuredTechniqueId": "swordfish"
+    },
+    {
+      "givens": "003901600009800230500020000600002047005407900730100002000050009047008500002709100",
+      "solution": "423971685179865234568324791691582347285437916734196852816253479947618523352749168",
+      "effortScore": 178,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 40,
+        "hidden-single": 8,
+        "block-elimination": 2,
+        "naked-pair": 1,
+        "two-string-kite": 1,
+        "hidden-unique-rectangle": 1,
+        "wxyz-wing": 2,
+        "bivalue-universal-grave": 1
+      },
+      "seed": "3202608234009",
+      "featuredTechniqueId": "bivalue-universal-grave"
+    },
+    {
+      "givens": "000001002035000000009250074000000548000000000392000000740036200000000410500700000",
+      "solution": "487691352235478196619253874176329548854167923392845761741936285963582417528714639",
+      "effortScore": 211,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 39,
+        "hidden-single": 18,
+        "block-elimination": 10,
+        "w-wing": 2,
+        "xy-chain": 1,
+        "hidden-triple": 1
+      },
+      "seed": "3202608239486",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "610000002703400000420008009001037500500801007009540600100700045000006903900000016",
+      "solution": "618379452793425168425618739861937524542861397379542681186793245254186973937254816",
+      "effortScore": 145,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 35,
+        "hidden-single": 14,
+        "block-elimination": 1,
+        "w-wing": 2,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608231005",
+      "featuredTechniqueId": "w-wing"
+    },
+    {
+      "givens": "310000020007930000008762000180400000004000300000008075000576200000093100030000067",
+      "solution": "319845726627931854458762913183457692574629381296318475841576239765293148932184567",
+      "effortScore": 213,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 48,
+        "hidden-single": 5,
+        "block-elimination": 3,
+        "hidden-pair": 2,
+        "two-string-kite": 1,
+        "xyz-wing": 1,
+        "simple-coloring": 1,
+        "hidden-unique-rectangle": 1,
+        "wxyz-wing": 2
+      },
+      "seed": "3202608236419",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "052786900900000078000030000700300500020010030006005001000070000360000005004158360",
+      "solution": "152786943943521678678439152781364529529817436436295781815673294367942815294158367",
+      "effortScore": 196,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 33,
+        "hidden-single": 19,
+        "block-elimination": 6,
+        "two-string-kite": 1,
+        "w-wing": 2,
+        "sashimi-swordfish": 1
+      },
+      "seed": "4202608315164",
+      "featuredTechniqueId": "sashimi-swordfish"
+    },
+    {
+      "givens": "000005290000410000000200018090004703000080000308900060950001000000039000062800000",
+      "solution": "841375296629418375537296418295164783416783952378952164953621847784539621162847539",
+      "effortScore": 268,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 45,
+        "hidden-single": 11,
+        "block-elimination": 7,
+        "two-string-kite": 2,
+        "hidden-unique-rectangle": 2,
+        "wxyz-wing": 2,
+        "naked-pair": 2,
+        "xyz-wing": 1,
+        "finned-x-wing": 1
+      },
+      "seed": "3202608231917",
+      "featuredTechniqueId": "hidden-unique-rectangle"
+    },
+    {
+      "givens": "308070040056290010009030000001005900070040030004300700000020100090013670080050402",
+      "solution": "318576249756294318249138567831765924675942831924381756567429183492813675183657492",
+      "effortScore": 194,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 39,
+        "hidden-single": 11,
+        "block-elimination": 4,
+        "skyscraper": 2,
+        "xy-chain": 2,
+        "naked-pair": 1,
+        "w-wing": 1
+      },
+      "seed": "3202608241788",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "006003000047000501000200600850000900002000100009000073003009000704000320000500400",
+      "solution": "986153742247968531135274689851327964372496158469815273523749816794681325618532497",
+      "effortScore": 279,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 42,
+        "hidden-single": 15,
+        "block-elimination": 7,
+        "two-string-kite": 1,
+        "x-wing": 1,
+        "xyz-wing": 2,
+        "w-wing": 1,
+        "wxyz-wing": 3,
+        "naked-pair": 2,
+        "hidden-pair": 1
+      },
+      "seed": "3202608232468",
+      "featuredTechniqueId": "wxyz-wing"
+    },
+    {
+      "givens": "920000000006040009043000608000052160208107904061930000604000780300080400000000093",
+      "solution": "925678341876341529143529678439852167258167934761934852614293785392785416587416293",
+      "effortScore": 233,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 41,
+        "hidden-single": 8,
+        "two-string-kite": 1,
+        "finned-x-wing": 2,
+        "xy-wing": 2,
+        "finned-swordfish": 1,
+        "w-wing": 1,
+        "simple-coloring": 1,
+        "block-elimination": 1,
+        "naked-pair": 1,
+        "x-wing": 1
+      },
+      "seed": "3202608239795",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "709002030540179002000040007350000060001000500060000019100080000800534071030900806",
+      "solution": "719862435543179682682345197354791268971628543268453719197286354826534971435917826",
+      "effortScore": 199,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 44,
+        "hidden-single": 5,
+        "skyscraper": 2,
+        "swordfish": 1,
+        "w-wing": 1,
+        "wxyz-wing": 2,
+        "xyz-wing": 1,
+        "two-string-kite": 1
+      },
+      "seed": "3202608242516",
+      "featuredTechniqueId": "swordfish"
+    },
+    {
+      "givens": "800003002307401860010600790000006300000000000003200000021008030085307104700100008",
+      "solution": "856973412397421865214685793142856379568739241973214586421568937685397124739142658",
+      "effortScore": 183,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 41,
+        "hidden-single": 10,
+        "block-elimination": 4,
+        "naked-pair": 1,
+        "unique-rectangle": 1,
+        "w-wing": 3
+      },
+      "seed": "3202608236758",
+      "featuredTechniqueId": "unique-rectangle"
+    },
+    {
+      "givens": "000860000240009000685400070108004060000000000060200409090003618000900057000086000",
+      "solution": "379865142241739586685421973128394765934657821567218439492573618816942357753186294",
+      "effortScore": 243,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 15,
+        "block-elimination": 7,
+        "naked-pair": 1,
+        "naked-single": 38,
+        "hidden-pair": 2,
+        "skyscraper": 1,
+        "xyz-wing": 1,
+        "finned-x-wing": 1,
+        "wxyz-wing": 2,
+        "xy-chain": 1
+      },
+      "seed": "3202608233176",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "704090008680000010003000400002960007000805000500014900001000700050000023800030605",
+      "solution": "724391568685427319193586472412963857369875241578214936231659784956748123847132695",
+      "effortScore": 193,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 42,
+        "hidden-single": 11,
+        "block-elimination": 1,
+        "naked-triple": 1,
+        "two-string-kite": 2,
+        "w-wing": 2,
+        "wxyz-wing": 1,
+        "x-wing": 1
+      },
+      "seed": "3202608233122",
+      "featuredTechniqueId": "w-wing"
+    },
+    {
+      "givens": "070003904000000087500700300400071000001305800000940006002004008350000000907100030",
+      "solution": "876213954123459687549786312498671523761325849235948176612534798354897261987162435",
+      "effortScore": 277,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 18,
+        "block-elimination": 7,
+        "skyscraper": 2,
+        "sashimi-x-wing": 1,
+        "finned-swordfish": 1,
+        "w-wing": 1,
+        "naked-single": 35,
+        "simple-coloring": 1,
+        "hidden-pair": 1,
+        "naked-pair": 1,
+        "xy-wing": 2
+      },
+      "seed": "3202608250446",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "504001600000000502080500090008923010000000000060485900070004050806000000005100804",
+      "solution": "524391678319678542687542391458923716932716485761485923173864259846259137295137864",
+      "effortScore": 205,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 18,
+        "block-elimination": 5,
+        "wxyz-wing": 1,
+        "naked-pair": 2,
+        "w-wing": 1,
+        "naked-single": 35,
+        "two-string-kite": 1,
+        "sashimi-swordfish": 1
+      },
+      "seed": "3202608250688",
+      "featuredTechniqueId": "sashimi-swordfish"
+    },
+    {
+      "givens": "700004600000006037005000089801000000020607010000000205630000500450200000007900006",
+      "solution": "713894652948526137265371489891452763524637918376189245632718594459263871187945326",
+      "effortScore": 301,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 17,
+        "naked-single": 38,
+        "block-elimination": 9,
+        "hidden-pair": 2,
+        "naked-pair": 1,
+        "two-string-kite": 2,
+        "finned-x-wing": 2,
+        "xy-chain": 3,
+        "hidden-unique-rectangle": 1
+      },
+      "seed": "3202608245828",
+      "featuredTechniqueId": "hidden-unique-rectangle"
+    },
+    {
+      "givens": "000005009040017052003000008000081000001000400000690000900000200350460070700200000",
+      "solution": "187325649649817352523946718496781523871532496235694187964178235352469871718253964",
+      "effortScore": 241,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 36,
+        "hidden-single": 21,
+        "block-elimination": 4,
+        "wxyz-wing": 2,
+        "xy-chain": 2,
+        "xyz-wing": 1,
+        "w-wing": 1
+      },
+      "seed": "3202608233178",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "960000017000708000008060400006003090590426078070500600002050900000302000150000083",
+      "solution": "965234817234718569718965432426873195591426378873591624382157946649382751157649283",
+      "effortScore": 280,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 36,
+        "hidden-single": 14,
+        "block-elimination": 7,
+        "two-string-kite": 2,
+        "wxyz-wing": 4,
+        "xy-wing": 1,
+        "naked-pair": 1,
+        "w-wing": 2
+      },
+      "seed": "3202608233979",
+      "featuredTechniqueId": "wxyz-wing"
+    },
+    {
+      "givens": "000480000004650070150007000000708004027040190500109000000800063070036900000012000",
+      "solution": "792483615384651279156297438961728354827345196543169782219874563478536921635912847",
+      "effortScore": 270,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 45,
+        "hidden-single": 7,
+        "block-elimination": 2,
+        "naked-pair": 1,
+        "xy-wing": 1,
+        "hidden-unique-rectangle": 2,
+        "simple-coloring": 1,
+        "hidden-triple": 1,
+        "skyscraper": 1,
+        "two-string-kite": 2,
+        "x-wing": 1,
+        "finned-x-wing": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "4202608266900",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "050000030810900004000460100000807003070000010500604000002043000700008045030000090",
+      "solution": "654781239817932564329465187146827953278359416593614728982543671761298345435176892",
+      "effortScore": 193,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 22,
+        "naked-single": 33,
+        "block-elimination": 1,
+        "two-string-kite": 1,
+        "x-wing": 1,
+        "swordfish": 1,
+        "w-wing": 2
+      },
+      "seed": "3202608247021",
+      "featuredTechniqueId": "swordfish"
+    },
+    {
+      "givens": "000850600600009000057000002002085006005000700900740300100000540000100009006074000",
+      "solution": "429857631613429875857613492742385916385961724961742358138296547574138269296574183",
+      "effortScore": 227,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 17,
+        "block-elimination": 8,
+        "naked-single": 38,
+        "two-string-kite": 1,
+        "hidden-unique-rectangle": 2,
+        "skyscraper": 1,
+        "naked-pair": 1,
+        "unique-rectangle": 1
+      },
+      "seed": "3202608232336",
+      "featuredTechniqueId": "unique-rectangle"
+    },
+    {
+      "givens": "050008107000000098090120604000000830000709000062000000506073040240000000903200080",
+      "solution": "654398127127654398398127654719462835835719462462835719586973241241586973973241586",
+      "effortScore": 223,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 38,
+        "hidden-single": 15,
+        "block-elimination": 4,
+        "two-string-kite": 1,
+        "xy-chain": 1,
+        "w-wing": 1,
+        "xy-wing": 2,
+        "xyz-wing": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608233266",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "000316000070098600030000009004000090206000708050000300500000040007820060000471000",
+      "solution": "829316475475298631631754829314587296296143758758962314582639147147825963963471582",
+      "effortScore": 179,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 19,
+        "naked-single": 36,
+        "hidden-pair": 1,
+        "two-string-kite": 1,
+        "w-wing": 2,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608234074",
+      "featuredTechniqueId": "w-wing"
+    },
+    {
+      "givens": "400090000000701546000005800820000900006000300009000017004900000387604000000080001",
+      "solution": "465298173298731546731465829823176954176549382549823617614952738387614295952387461",
+      "effortScore": 195,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 40,
+        "hidden-single": 15,
+        "block-elimination": 2,
+        "hidden-pair": 1,
+        "w-wing": 1,
+        "hidden-unique-rectangle": 1,
+        "simple-coloring": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608242811",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "009700800000035010300000746006010070193000685070050300935000008060590000001006500",
+      "solution": "219764853647835912358921746586319274193247685472658391935172468864593127721486539",
+      "effortScore": 289,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 12,
+        "block-elimination": 7,
+        "naked-pair": 1,
+        "two-string-kite": 2,
+        "xy-wing": 5,
+        "skyscraper": 1,
+        "sashimi-swordfish": 1,
+        "w-wing": 2,
+        "naked-single": 37
+      },
+      "seed": "7202608230330",
+      "featuredTechniqueId": "sashimi-swordfish"
+    },
+    {
+      "givens": "000001203000030605320400000280500100070020050005009032000004071406010000709300000",
+      "solution": "564791283197238645328465719283546197971823456645179832832654971456917328719382564",
+      "effortScore": 166,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 9,
+        "naked-single": 43,
+        "block-elimination": 5,
+        "naked-pair": 1,
+        "hidden-unique-rectangle": 2,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608232278",
+      "featuredTechniqueId": "hidden-unique-rectangle"
+    },
+    {
+      "givens": "802630000000890001000004200063000920200000005054000160006500000400028000000016507",
+      "solution": "892631754547892631631754289163475928289163475754289163316547892475928316928316547",
+      "effortScore": 275,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 18,
+        "naked-single": 35,
+        "block-elimination": 6,
+        "hidden-pair": 2,
+        "two-string-kite": 2,
+        "w-wing": 2,
+        "xy-chain": 2,
+        "x-wing": 1,
+        "skyscraper": 1
+      },
+      "seed": "3202608242056",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "087000014000402080400900000640001000001000300000600092000009008060304000170000420",
+      "solution": "987536214536412789412987635643291857291758346758643192324179568865324971179865423",
+      "effortScore": 231,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 41,
+        "hidden-single": 14,
+        "block-elimination": 7,
+        "naked-pair": 4,
+        "two-string-kite": 1,
+        "x-wing": 1,
+        "wxyz-wing": 2,
+        "w-wing": 1
+      },
+      "seed": "3202608234202",
+      "featuredTechniqueId": "wxyz-wing"
+    },
+    {
+      "givens": "000007400000102830020080090030059000017000580000670040080090070041208000009700000",
+      "solution": "358967412976142835124385697432859761617423589895671243283596174741238956569714328",
+      "effortScore": 261,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 17,
+        "naked-single": 36,
+        "block-elimination": 5,
+        "naked-pair": 4,
+        "finned-x-wing": 1,
+        "finned-swordfish": 1,
+        "w-wing": 1,
+        "two-string-kite": 1,
+        "simple-coloring": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608243793",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "400200700000006008000438105500000400810000063009000007306182000700300000008009004",
+      "solution": "483215796251976348967438125572693481814527963639841257346182579795364812128759634",
+      "effortScore": 223,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 45,
+        "hidden-single": 8,
+        "block-elimination": 5,
+        "naked-pair": 2,
+        "hidden-pair": 1,
+        "two-string-kite": 1,
+        "finned-x-wing": 1,
+        "swordfish": 1,
+        "wxyz-wing": 2,
+        "w-wing": 1
+      },
+      "seed": "3202608246913",
+      "featuredTechniqueId": "swordfish"
+    },
+    {
+      "givens": "960040025000608400030500000210069007004000900600730012000003050002906000740020098",
+      "solution": "968347125521698473437512869215869347374251986689734512896473251152986734743125698",
+      "effortScore": 178,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 40,
+        "hidden-single": 8,
+        "block-elimination": 2,
+        "naked-pair": 1,
+        "two-string-kite": 1,
+        "hidden-unique-rectangle": 1,
+        "wxyz-wing": 2,
+        "bivalue-universal-grave": 1
+      },
+      "seed": "3202608234009",
+      "featuredTechniqueId": "bivalue-universal-grave"
+    },
+    {
+      "givens": "800290000070060010090007006209003080400000001080900703500100070020030060000086002",
+      "solution": "856291437374865219192347856219473685437658921685912743568129374921734568743586192",
+      "effortScore": 233,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 41,
+        "hidden-single": 12,
+        "block-elimination": 2,
+        "xy-wing": 3,
+        "w-wing": 2,
+        "finned-x-wing": 1,
+        "xyz-wing": 1,
+        "xy-chain": 1,
+        "naked-pair": 1
+      },
+      "seed": "3202608242293",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "700090003030000091090006000060800902002305400407002030000100060120000070600040009",
+      "solution": "748291653536487291291536748365874912912365487487912536874129365129653874653748129",
+      "effortScore": 327,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 14,
+        "naked-single": 39,
+        "block-elimination": 6,
+        "hidden-pair": 2,
+        "two-string-kite": 1,
+        "x-wing": 1,
+        "w-wing": 4,
+        "wxyz-wing": 3,
+        "naked-pair": 1,
+        "naked-triple": 1,
+        "xy-wing": 1
+      },
+      "seed": "3202608234375",
+      "featuredTechniqueId": "w-wing"
+    },
+    {
+      "givens": "003700000840600100050009078700480200000000000005097006470800020008001094000004600",
+      "solution": "913748562847652139256319478791486253684523917325197846479865321568231794132974685",
+      "effortScore": 255,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 21,
+        "naked-single": 32,
+        "block-elimination": 4,
+        "finned-x-wing": 1,
+        "sashimi-swordfish": 1,
+        "w-wing": 2,
+        "simple-coloring": 1,
+        "wxyz-wing": 1,
+        "skyscraper": 1
+      },
+      "seed": "3202608248044",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "001070005004000600250960030100740800800609004003028006040085061006000500500090700",
+      "solution": "691374285734852619258961437169743852825619374473528196347285961916437528582196743",
+      "effortScore": 193,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 42,
+        "hidden-single": 7,
+        "block-elimination": 5,
+        "skyscraper": 1,
+        "sashimi-swordfish": 1,
+        "naked-triple": 1,
+        "w-wing": 1,
+        "wxyz-wing": 2
+      },
+      "seed": "7202608231110",
+      "featuredTechniqueId": "sashimi-swordfish"
+    },
+    {
+      "givens": "000400007780500000090200006400000360200000001056000002600009020000003014900008000",
+      "solution": "563491287782536149194287536419872365278365491356914872635149728827653914941728653",
+      "effortScore": 221,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 9,
+        "naked-single": 48,
+        "block-elimination": 4,
+        "naked-pair": 2,
+        "hidden-pair": 1,
+        "hidden-triple": 1,
+        "hidden-unique-rectangle": 1,
+        "xy-chain": 3
+      },
+      "seed": "3202608246556",
+      "featuredTechniqueId": "hidden-unique-rectangle"
+    },
+    {
+      "givens": "000010000800020914409000500058092001000030000100850790006000103942080005000070000",
+      "solution": "725914368863527914419368527658792431297431856134856792576249183942183675381675249",
+      "effortScore": 220,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 42,
+        "hidden-single": 10,
+        "block-elimination": 5,
+        "hidden-pair": 1,
+        "hidden-triple": 1,
+        "x-wing": 1,
+        "xy-wing": 1,
+        "w-wing": 1,
+        "naked-triple": 1,
+        "naked-pair": 1,
+        "wxyz-wing": 1,
+        "xy-chain": 1
+      },
+      "seed": "3202608234271",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "006008040000060003030040206450007100000405000002300095308050020200010000040200300",
+      "solution": "726138549594762813831549276459627138183495762672381495318954627267813954945276381",
+      "effortScore": 213,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 37,
+        "hidden-single": 16,
+        "block-elimination": 5,
+        "naked-pair": 1,
+        "wxyz-wing": 2,
+        "w-wing": 2,
+        "xyz-wing": 1
+      },
+      "seed": "3202608235262",
+      "featuredTechniqueId": "wxyz-wing"
+    },
+    {
+      "givens": "000729008070008040000500020000000102480000073205000000040007000030400010700396000",
+      "solution": "154729638972638541863541729397864152486152973215973864548217396639485217721396485",
+      "effortScore": 233,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 15,
+        "block-elimination": 4,
+        "hidden-pair": 2,
+        "two-string-kite": 1,
+        "hidden-unique-rectangle": 2,
+        "simple-coloring": 1,
+        "x-wing": 1,
+        "xy-wing": 1,
+        "naked-single": 40
+      },
+      "seed": "4202608256693",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "000900470900076000004050008890000500105000607006000093500080700000760001047002000",
+      "solution": "251938476938476125764251938893647512125893647476125893512389764389764251647512389",
+      "effortScore": 237,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 16,
+        "block-elimination": 6,
+        "naked-single": 37,
+        "naked-pair": 2,
+        "hidden-triple": 1,
+        "two-string-kite": 1,
+        "swordfish": 1,
+        "xy-wing": 1,
+        "w-wing": 1,
+        "x-wing": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608246969",
+      "featuredTechniqueId": "swordfish"
+    },
+    {
+      "givens": "900001002047300060032506701001003000000000000000900100506107820010002690200600007",
+      "solution": "965471382147328569832596741471283956659714238328965174596147823714832695283659417",
+      "effortScore": 183,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 41,
+        "hidden-single": 10,
+        "block-elimination": 4,
+        "naked-pair": 1,
+        "unique-rectangle": 1,
+        "w-wing": 3
+      },
+      "seed": "3202608236758",
+      "featuredTechniqueId": "unique-rectangle"
+    },
+    {
+      "givens": "000094000009500003507600000490010000085060120000050049000006401900001200000820000",
+      "solution": "638194752149572863527683914496217538385469127271358649852936471963741285714825396",
+      "effortScore": 192,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 39,
+        "hidden-single": 15,
+        "block-elimination": 8,
+        "hidden-pair": 1,
+        "xy-chain": 2,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608234376",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "000008900000000087800931502340002000016090820000100039508316004630000000004700000",
+      "solution": "452678913193524687867931542349852176716493825285167439578316294631249758924785361",
+      "effortScore": 174,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 41,
+        "hidden-single": 9,
+        "skyscraper": 1,
+        "two-string-kite": 2,
+        "w-wing": 2,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608235737",
+      "featuredTechniqueId": "w-wing"
+    },
+    {
+      "givens": "800050000150700200409000100300100009004208500500004003003000904005007082000020001",
+      "solution": "832651497156749238479382165328165749794238516561974823283516974615497382947823651",
+      "effortScore": 185,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 40,
+        "hidden-single": 13,
+        "block-elimination": 2,
+        "two-string-kite": 1,
+        "x-wing": 1,
+        "w-wing": 2,
+        "simple-coloring": 1
+      },
+      "seed": "4202608298527",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "607090000010700000405801007009100003703040108800006900900208706000004080000030409",
+      "solution": "637495812218763594495821367549182673763549128821376945954218736376954281182637459",
+      "effortScore": 314,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 14,
+        "naked-single": 36,
+        "block-elimination": 4,
+        "hidden-pair": 1,
+        "finned-x-wing": 1,
+        "xy-wing": 1,
+        "two-string-kite": 1,
+        "w-wing": 3,
+        "finned-swordfish": 1,
+        "xyz-wing": 2,
+        "naked-pair": 1,
+        "swordfish": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608249399",
+      "featuredTechniqueId": "finned-swordfish"
+    },
+    {
+      "givens": "007024060080000500300070402623009800000000000005700623109080006008000030040390700",
+      "solution": "597824361482613597361975482623159874874236915915748623139587246758462139246391758",
+      "effortScore": 267,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 41,
+        "hidden-single": 10,
+        "block-elimination": 7,
+        "hidden-pair": 2,
+        "naked-triple": 1,
+        "xyz-wing": 2,
+        "two-string-kite": 1,
+        "hidden-unique-rectangle": 2,
+        "xy-chain": 2
+      },
+      "seed": "3202608247082",
+      "featuredTechniqueId": "hidden-unique-rectangle"
+    },
+    {
+      "givens": "000610080000408029005000106700840900030000050009065008507000200390106000060074000",
+      "solution": "923617584671458329485932176756843912834291657219765438547389261398126745162574893",
+      "effortScore": 245,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 17,
+        "naked-single": 34,
+        "block-elimination": 4,
+        "naked-pair": 1,
+        "sashimi-x-wing": 1,
+        "skyscraper": 1,
+        "w-wing": 2,
+        "wxyz-wing": 2,
+        "xy-chain": 1
+      },
+      "seed": "3202608234588",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "063500700100000000900380400708063040050070060030940208006031007000000004004009820",
+      "solution": "863514792145297683972386415728163549459872361631945278286431957597628134314759826",
+      "effortScore": 138,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 45,
+        "hidden-single": 5,
+        "skyscraper": 1,
+        "w-wing": 2,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608236308",
+      "featuredTechniqueId": "wxyz-wing"
+    },
+    {
+      "givens": "920700100000063000030000700570800600000020000006007013003000080000510000005006097",
+      "solution": "924785136857163429631492758579831642318624975246957813463279581792518364185346297",
+      "effortScore": 254,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 23,
+        "block-elimination": 6,
+        "two-string-kite": 1,
+        "x-wing": 1,
+        "naked-single": 33,
+        "xyz-wing": 1,
+        "w-wing": 2,
+        "simple-coloring": 1,
+        "xy-wing": 1
+      },
+      "seed": "4202608351729",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "000130470032700000040005030003004608800000004904500300090800020000007580085021000",
+      "solution": "568132479132749865749685231213974658856213794974568312497856123321497586685321947",
+      "effortScore": 249,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 42,
+        "hidden-single": 9,
+        "block-elimination": 4,
+        "naked-pair": 4,
+        "hidden-pair": 2,
+        "two-string-kite": 2,
+        "x-wing": 1,
+        "w-wing": 1,
+        "skyscraper": 1,
+        "swordfish": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608249440",
+      "featuredTechniqueId": "swordfish"
+    },
+    {
+      "givens": "090520300008009001000000600070200004030607020100003060003000000900100400002038090",
+      "solution": "796521348348769251251384679679215834834697125125843967483976512967152483512438796",
+      "effortScore": 251,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 17,
+        "block-elimination": 8,
+        "naked-single": 38,
+        "two-string-kite": 1,
+        "hidden-unique-rectangle": 3,
+        "skyscraper": 1,
+        "naked-pair": 1,
+        "unique-rectangle": 1
+      },
+      "seed": "3202608232336",
+      "featuredTechniqueId": "unique-rectangle"
+    },
+    {
+      "givens": "024350680900070000050000200000020003003809400200010000002000090000090002098047310",
+      "solution": "724351689986472531351986274869724153513869427247513968472135896135698742698247315",
+      "effortScore": 207,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 39,
+        "hidden-single": 14,
+        "block-elimination": 8,
+        "naked-pair": 1,
+        "x-wing": 1,
+        "w-wing": 1,
+        "wxyz-wing": 1,
+        "hidden-pair": 1,
+        "xy-chain": 1
+      },
+      "seed": "3202608234877",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "070508600008000003000040250001007000320000047000200800094070000700000100006904030",
+      "solution": "473528619258169473619743258861497325325681947947235861194372586732856194586914732",
+      "effortScore": 203,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 44,
+        "hidden-single": 11,
+        "block-elimination": 3,
+        "finned-x-wing": 1,
+        "w-wing": 3,
+        "xy-wing": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608236816",
+      "featuredTechniqueId": "w-wing"
+    },
+    {
+      "givens": "075280030280001500000000408050009200802000904009800060108000000007100059090027810",
+      "solution": "975284136284361597361975428653749281812653974749812365138596742427138659596427813",
+      "effortScore": 177,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 33,
+        "hidden-single": 16,
+        "block-elimination": 2,
+        "naked-pair": 2,
+        "simple-coloring": 1,
+        "w-wing": 2
+      },
+      "seed": "7202608230395",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "600005009097400800000009040089000000000516000000000420010300000003004980500800007",
+      "solution": "624185379397462815851739642789243156432516798165978423918327564273654981546891237",
+      "effortScore": 244,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 15,
+        "naked-single": 41,
+        "block-elimination": 7,
+        "hidden-pair": 1,
+        "two-string-kite": 2,
+        "finned-x-wing": 1,
+        "swordfish": 1,
+        "finned-swordfish": 1,
+        "w-wing": 1,
+        "skyscraper": 1
+      },
+      "seed": "4202608243365",
+      "featuredTechniqueId": "finned-swordfish"
+    },
+    {
+      "givens": "620070005501600000009100600000049003010080070400530000002007300000005806100060047",
+      "solution": "628974135531628794749153682286749513315286479497531268862497351974315826153862947",
+      "effortScore": 162,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 42,
+        "hidden-single": 10,
+        "naked-pair": 1,
+        "hidden-unique-rectangle": 2,
+        "wxyz-wing": 1,
+        "xy-wing": 1
+      },
+      "seed": "3202608232594",
+      "featuredTechniqueId": "hidden-unique-rectangle"
+    },
+    {
+      "givens": "500600000760009004039408070020900000401000709000001060010504690900100025000006001",
+      "solution": "548672913762319854139458276625937148481265739397841562813524697976183425254796381",
+      "effortScore": 363,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 15,
+        "block-elimination": 7,
+        "naked-triple": 1,
+        "sashimi-x-wing": 1,
+        "xy-wing": 2,
+        "finned-x-wing": 1,
+        "xy-chain": 6,
+        "naked-single": 36,
+        "w-wing": 2
+      },
+      "seed": "3202608244749",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "070039000210000006000200074500900080900801005020005009390002000700000012000540090",
+      "solution": "475639128218754936639218574547963281963821745821475369396182457754396812182547693",
+      "effortScore": 217,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 6,
+        "naked-pair": 1,
+        "block-elimination": 5,
+        "hidden-pair": 1,
+        "xyz-wing": 1,
+        "w-wing": 2,
+        "naked-single": 47,
+        "two-string-kite": 1,
+        "x-wing": 1,
+        "wxyz-wing": 1,
+        "naked-triple": 1
+      },
+      "seed": "3202608237507",
+      "featuredTechniqueId": "wxyz-wing"
+    },
+    {
+      "givens": "000009070080230004090178500008010600060807010005020700007381050500094080010600000",
+      "solution": "352469871781235964694178532478513629269847315135926748947381256526794183813652497",
+      "effortScore": 213,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 40,
+        "hidden-single": 9,
+        "block-elimination": 5,
+        "simple-coloring": 1,
+        "wxyz-wing": 2,
+        "xy-wing": 2,
+        "w-wing": 1,
+        "naked-pair": 1
+      },
+      "seed": "3202608236903",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "000014276000760590000000001695030100000000000004070659900000000056049000321650000",
+      "solution": "589314276413762598267985431695438127172596843834271659948123765756849312321657984",
+      "effortScore": 243,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 18,
+        "naked-single": 33,
+        "block-elimination": 2,
+        "skyscraper": 1,
+        "swordfish": 1,
+        "two-string-kite": 1,
+        "x-wing": 1,
+        "finned-swordfish": 1,
+        "w-wing": 2,
+        "wxyz-wing": 1
+      },
+      "seed": "7202608230642",
+      "featuredTechniqueId": "swordfish"
+    },
+    {
+      "givens": "080201090100060000060003420900800502010402060204009007095300010000090006070108050",
+      "solution": "387241695142965873569783421936817542718452369254639187495376218821594736673128954",
+      "effortScore": 186,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 40,
+        "hidden-single": 8,
+        "block-elimination": 2,
+        "naked-pair": 2,
+        "two-string-kite": 1,
+        "hidden-unique-rectangle": 1,
+        "wxyz-wing": 2,
+        "bivalue-universal-grave": 1
+      },
+      "seed": "3202608234009",
+      "featuredTechniqueId": "bivalue-universal-grave"
+    },
+    {
+      "givens": "800050600005000407063000020002516000600384002000729500080000130506000800004090006",
+      "solution": "847952613295631487163478925972516348651384792438729561789265134526143879314897256",
+      "effortScore": 148,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 48,
+        "hidden-single": 2,
+        "skyscraper": 1,
+        "naked-pair": 1,
+        "block-elimination": 1,
+        "w-wing": 2,
+        "xy-chain": 1
+      },
+      "seed": "3202608245721",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "702001040610090020000230500000065000080000010000480000009072000060040032070500904",
+      "solution": "732651849615894327498237561327165498984723615156489273849372156561948732273516984",
+      "effortScore": 275,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 36,
+        "hidden-single": 17,
+        "block-elimination": 4,
+        "two-string-kite": 1,
+        "x-wing": 2,
+        "xy-wing": 1,
+        "w-wing": 3,
+        "wxyz-wing": 1,
+        "naked-triple": 1,
+        "naked-pair": 1,
+        "xyz-wing": 1
+      },
+      "seed": "3202608237683",
+      "featuredTechniqueId": "w-wing"
+    },
+    {
+      "givens": "070000092000057400104600000042590007000000000700084560000001904009760000310000050",
+      "solution": "573418692296357481184629375842596137965173248731284569657831924429765813318942756",
+      "effortScore": 179,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 12,
+        "naked-single": 41,
+        "block-elimination": 2,
+        "hidden-pair": 3,
+        "simple-coloring": 1,
+        "w-wing": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608241074",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "600700900700050016000006072000009600100807004004300000270400000540010008001008009",
+      "solution": "613782945782954316495136872827549631136827594954361287278495163549613728361278459",
+      "effortScore": 211,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 39,
+        "hidden-single": 14,
+        "block-elimination": 4,
+        "hidden-pair": 1,
+        "xyz-wing": 1,
+        "naked-pair": 1,
+        "w-wing": 2,
+        "xy-wing": 1,
+        "finned-swordfish": 1
+      },
+      "seed": "3202608230819",
+      "featuredTechniqueId": "finned-swordfish"
+    },
+    {
+      "givens": "700408009000001800800000030000040905520070084608020000090000008001600000400502007",
+      "solution": "713468259952731846864259731137846925529173684648925173295317468371684592486592317",
+      "effortScore": 186,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 13,
+        "naked-single": 41,
+        "block-elimination": 4,
+        "naked-pair": 1,
+        "hidden-pair": 1,
+        "hidden-unique-rectangle": 1,
+        "wxyz-wing": 2,
+        "naked-triple": 1
+      },
+      "seed": "3202608232718",
+      "featuredTechniqueId": "hidden-unique-rectangle"
+    },
+    {
+      "givens": "970000012000007000000200050304012009100509003500340108030008000000400000210000034",
+      "solution": "975634812821957346643281957364812579182579463597346128436128795759463281218795634",
+      "effortScore": 193,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 47,
+        "hidden-single": 6,
+        "naked-pair": 1,
+        "two-string-kite": 1,
+        "finned-x-wing": 1,
+        "wxyz-wing": 1,
+        "xy-chain": 3
+      },
+      "seed": "3202608235037",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "020008050107900800006100049000094000009803500000510000680001900005009603090300010",
+      "solution": "924638157157942836836175249571294368249863571368517492683751924715429683492386715",
+      "effortScore": 219,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 15,
+        "naked-single": 36,
+        "naked-pair": 1,
+        "two-string-kite": 1,
+        "w-wing": 3,
+        "finned-x-wing": 1,
+        "xyz-wing": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608238107",
+      "featuredTechniqueId": "wxyz-wing"
+    },
+    {
+      "givens": "570040000003705000090002000042000000708429503000000290000800040000503900000010035",
+      "solution": "576948321213765489894132657942351876768429513135687294357896142421573968689214735",
+      "effortScore": 240,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 18,
+        "block-elimination": 6,
+        "naked-pair": 1,
+        "hidden-pair": 1,
+        "finned-x-wing": 1,
+        "w-wing": 1,
+        "wxyz-wing": 1,
+        "simple-coloring": 1,
+        "sashimi-x-wing": 1,
+        "naked-single": 36,
+        "x-wing": 1
+      },
+      "seed": "4202608303730",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "002069403703500069000000000807300000020080040000006907000000000310008704208790100",
+      "solution": "152869473743512869689473512897341256526987341431256987974135628315628794268794135",
+      "effortScore": 172,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 14,
+        "block-elimination": 4,
+        "naked-single": 38,
+        "two-string-kite": 1,
+        "swordfish": 1,
+        "wxyz-wing": 1,
+        "w-wing": 1
+      },
+      "seed": "7202608231705",
+      "featuredTechniqueId": "swordfish"
+    },
+    {
+      "givens": "740500003290000040003000205320006504000000000504900061102000900050000086400005032",
+      "solution": "748529613295361748613874295329186574861457329574932861132648957957213486486795132",
+      "effortScore": 183,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 41,
+        "hidden-single": 10,
+        "block-elimination": 4,
+        "naked-pair": 1,
+        "unique-rectangle": 1,
+        "w-wing": 3
+      },
+      "seed": "3202608236758",
+      "featuredTechniqueId": "unique-rectangle"
+    },
+    {
+      "givens": "000040000006005009429000530000300704270809053503007000041000372600200400000090000",
+      "solution": "357942186816735249429681537198356724274819653563427918941568372685273491732194865",
+      "effortScore": 215,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 38,
+        "hidden-single": 13,
+        "block-elimination": 6,
+        "hidden-pair": 1,
+        "two-string-kite": 1,
+        "x-wing": 2,
+        "xy-chain": 2,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608236511",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "002081000000900430000002500010000309020000060705000010003600000058007000000140600",
+      "solution": "432581976581976432976432581814765329329814765765329814143658297658297143297143658",
+      "effortScore": 187,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 15,
+        "block-elimination": 6,
+        "naked-single": 42,
+        "wxyz-wing": 2,
+        "xy-wing": 1,
+        "w-wing": 1
+      },
+      "seed": "3202608238485",
+      "featuredTechniqueId": "w-wing"
+    },
+    {
+      "givens": "059280030060000000000000094090058002008321900200960080710000000000000060040095120",
+      "solution": "459287631163549278827613594694758312578321946231964785712436859985172463346895127",
+      "effortScore": 246,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 45,
+        "hidden-single": 7,
+        "naked-pair": 2,
+        "skyscraper": 4,
+        "two-string-kite": 1,
+        "simple-coloring": 1,
+        "naked-triple": 1,
+        "xy-wing": 1,
+        "w-wing": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "4202608338187",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "004200706100760000506000013009006007002000800400800100940000601000017005701009300",
+      "solution": "894231756123765984576948213389126547612574839457893162945382671238617495761459328",
+      "effortScore": 213,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 16,
+        "naked-single": 35,
+        "block-elimination": 5,
+        "skyscraper": 1,
+        "two-string-kite": 1,
+        "sashimi-x-wing": 1,
+        "finned-swordfish": 1,
+        "w-wing": 2
+      },
+      "seed": "3202608233404",
+      "featuredTechniqueId": "finned-swordfish"
+    },
+    {
+      "givens": "010009030008035002030001004107008300004060100005100809800300070600210400070800050",
+      "solution": "712489536498635712536721984127948365984563127365172849849356271653217498271894653",
+      "effortScore": 156,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 40,
+        "hidden-single": 10,
+        "hidden-pair": 1,
+        "naked-triple": 1,
+        "hidden-unique-rectangle": 2,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608232741",
+      "featuredTechniqueId": "hidden-unique-rectangle"
+    },
+    {
+      "givens": "100005068000000713008000000090018300004509800001740050000000400345000000810300002",
+      "solution": "173495268459682713628137549596218374734569821281743956962871435345926187817354692",
+      "effortScore": 341,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 20,
+        "block-elimination": 8,
+        "skyscraper": 3,
+        "two-string-kite": 3,
+        "w-wing": 2,
+        "naked-pair": 2,
+        "naked-single": 33,
+        "xy-wing": 2,
+        "wxyz-wing": 1,
+        "xy-chain": 1
+      },
+      "seed": "3202608235299",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "001405906800030000900720800069000000200000009000000170002048003000070005405603700",
+      "solution": "721485936854936217936721854369217548217854369548369172172548693693172485485693721",
+      "effortScore": 207,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 42,
+        "hidden-single": 11,
+        "block-elimination": 6,
+        "wxyz-wing": 2,
+        "naked-pair": 4,
+        "w-wing": 1,
+        "xy-wing": 1
+      },
+      "seed": "3202608239048",
+      "featuredTechniqueId": "wxyz-wing"
+    },
+    {
+      "givens": "000009100000763090002100700000000054079000810250000000001008900080956000005400000",
+      "solution": "736529148148763592592184736813697254679245813254831679421378965387956421965412387",
+      "effortScore": 233,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 15,
+        "block-elimination": 4,
+        "hidden-pair": 2,
+        "two-string-kite": 1,
+        "hidden-unique-rectangle": 2,
+        "simple-coloring": 1,
+        "x-wing": 1,
+        "xy-wing": 1,
+        "naked-single": 40
+      },
+      "seed": "4202608256693",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "060045308000100450000009100080600004000000000200008070005900000038006000607520030",
+      "solution": "761245398893167452542839167389671524176452983254398671425983716938716245617524839",
+      "effortScore": 261,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 15,
+        "block-elimination": 4,
+        "naked-pair": 1,
+        "sashimi-x-wing": 1,
+        "finned-swordfish": 1,
+        "sashimi-swordfish": 1,
+        "xy-chain": 2,
+        "w-wing": 1,
+        "wxyz-wing": 1,
+        "naked-single": 40
+      },
+      "seed": "3202608237095",
+      "featuredTechniqueId": "sashimi-swordfish"
+    },
+    {
+      "givens": "007008010040560007060000000200004100600209004008600009000000090700043060050700800",
+      "solution": "927438615843561927561927438279384156615279384438615279384156792792843561156792843",
+      "effortScore": 251,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 17,
+        "block-elimination": 8,
+        "naked-single": 38,
+        "two-string-kite": 1,
+        "hidden-unique-rectangle": 3,
+        "skyscraper": 1,
+        "naked-pair": 1,
+        "unique-rectangle": 1
+      },
+      "seed": "3202608232336",
+      "featuredTechniqueId": "unique-rectangle"
+    },
+    {
+      "givens": "307018000090700080100054000059000061002000900810000720000490007070001040000370608",
+      "solution": "327618495594723186168954372459237861732186954816549723681495237273861549945372618",
+      "effortScore": 299,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 14,
+        "naked-single": 37,
+        "block-elimination": 7,
+        "two-string-kite": 2,
+        "x-wing": 1,
+        "naked-triple": 1,
+        "wxyz-wing": 2,
+        "xy-chain": 3,
+        "naked-pair": 1,
+        "w-wing": 1
+      },
+      "seed": "3202608236858",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "100085000500620400020400000309100020070000030060003107000007060003056009000290001",
+      "solution": "134785692587629413926431758349178526871562934265943187492317865713856249658294371",
+      "effortScore": 205,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 45,
+        "hidden-single": 8,
+        "finned-x-wing": 1,
+        "xy-wing": 2,
+        "w-wing": 1,
+        "block-elimination": 1,
+        "wxyz-wing": 2,
+        "two-string-kite": 2
+      },
+      "seed": "3202608239109",
+      "featuredTechniqueId": "w-wing"
+    },
+    {
+      "givens": "040000510080900207000020300004003100050702080008500400007080000803009020015000030",
+      "solution": "742638519386915247591427368274863195159742683638591472427386951863159724915274836",
+      "effortScore": 185,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 40,
+        "hidden-single": 13,
+        "block-elimination": 2,
+        "two-string-kite": 1,
+        "x-wing": 1,
+        "w-wing": 2,
+        "simple-coloring": 1
+      },
+      "seed": "4202608298527",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "050000090007050102602000003300860000790143028000097001500000209106020700020000010",
+      "solution": "453216897987354162612789543341862975795143628268597431574631289136928754829475316",
+      "effortScore": 252,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 38,
+        "hidden-single": 12,
+        "block-elimination": 4,
+        "naked-pair": 2,
+        "two-string-kite": 2,
+        "xyz-wing": 1,
+        "finned-swordfish": 1,
+        "wxyz-wing": 1,
+        "w-wing": 2,
+        "xy-wing": 1
+      },
+      "seed": "3202608232949",
+      "featuredTechniqueId": "finned-swordfish"
+    },
+    {
+      "givens": "010500000005009003078300200002700000800000005000005800003002780200900600000006040",
+      "solution": "316524978425879163978361254542798316897613425631245897163452789254987631789136542",
+      "effortScore": 201,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 46,
+        "hidden-single": 11,
+        "block-elimination": 3,
+        "xy-wing": 1,
+        "hidden-unique-rectangle": 2,
+        "xy-chain": 2
+      },
+      "seed": "3202608247166",
+      "featuredTechniqueId": "hidden-unique-rectangle"
+    },
+    {
+      "givens": "010020900800000100309500002090015007004278300200360040900004208001000003002090010",
+      "solution": "415827936827936154369541782693415827154278369278369541936154278541782693782693415",
+      "effortScore": 234,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 42,
+        "hidden-single": 8,
+        "block-elimination": 5,
+        "xy-chain": 3,
+        "wxyz-wing": 2,
+        "naked-pair": 1,
+        "two-string-kite": 1,
+        "xy-wing": 1
+      },
+      "seed": "3202608236897",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "068905300000400250000007008502003680000209000031600502900700000017006000006502730",
+      "solution": "468925317173468259259317468592173684684259173731684592925731846317846925846592731",
+      "effortScore": 155,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 46,
+        "hidden-single": 3,
+        "two-string-kite": 1,
+        "block-elimination": 1,
+        "wxyz-wing": 3,
+        "w-wing": 1
+      },
+      "seed": "3202608239216",
+      "featuredTechniqueId": "wxyz-wing"
+    },
+    {
+      "givens": "000005200209700000000009104002400030070060090050002700506200000000007305001300000",
+      "solution": "417635289289714653365829174892471536174563892653982741536298417928147365741356928",
+      "effortScore": 254,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 23,
+        "block-elimination": 6,
+        "two-string-kite": 1,
+        "x-wing": 1,
+        "naked-single": 33,
+        "xyz-wing": 1,
+        "w-wing": 2,
+        "simple-coloring": 1,
+        "xy-wing": 1
+      },
+      "seed": "4202608351729",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "000030800009200000000008706200400508400090007908007003607300000000002400001080000",
+      "solution": "762134859589276314134958726276413598413895267958627143627341985895762431341589672",
+      "effortScore": 396,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 19,
+        "block-elimination": 8,
+        "naked-single": 37,
+        "hidden-pair": 2,
+        "two-string-kite": 5,
+        "wxyz-wing": 1,
+        "xy-chain": 3,
+        "naked-pair": 2,
+        "xyz-wing": 1,
+        "xy-wing": 1,
+        "sashimi-swordfish": 1,
+        "w-wing": 1
+      },
+      "seed": "3202608250433",
+      "featuredTechniqueId": "sashimi-swordfish"
+    },
+    {
+      "givens": "496001208802000000000000090009160000780904056000078900070000000000000801905800423",
+      "solution": "496751238832649715517283694249165387783924156651378942178432569324596871965817423",
+      "effortScore": 155,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 39,
+        "hidden-single": 12,
+        "block-elimination": 4,
+        "hidden-unique-rectangle": 1,
+        "wxyz-wing": 2
+      },
+      "seed": "3202608233051",
+      "featuredTechniqueId": "hidden-unique-rectangle"
+    },
+    {
+      "givens": "600900580000000007000064100805006090090205070040100805007310000200000000013008006",
+      "solution": "674931582139852467582764139825476391391285674746193825467319258258647913913528746",
+      "effortScore": 211,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 11,
+        "block-elimination": 4,
+        "naked-single": 42,
+        "finned-x-wing": 1,
+        "wxyz-wing": 3,
+        "hidden-pair": 1,
+        "two-string-kite": 1,
+        "xy-chain": 1
+      },
+      "seed": "3202608237226",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "001290000800314002500008000140030200050020010002070095000600001700943006000087400",
+      "solution": "431295687876314952529768143147539268953826714682471395394652871718943526265187439",
+      "effortScore": 240,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 38,
+        "hidden-single": 12,
+        "block-elimination": 4,
+        "naked-pair": 1,
+        "skyscraper": 1,
+        "two-string-kite": 2,
+        "finned-x-wing": 1,
+        "w-wing": 3,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608240789",
+      "featuredTechniqueId": "w-wing"
+    },
+    {
+      "givens": "000000080023070005000509300906020740012407560087050201005302000700090120030000000",
+      "solution": "569231487123874695874569312956123748312487569487956231695312874748695123231748956",
+      "effortScore": 193,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 40,
+        "hidden-single": 9,
+        "block-elimination": 5,
+        "simple-coloring": 1,
+        "wxyz-wing": 1,
+        "xy-wing": 2,
+        "w-wing": 1,
+        "naked-pair": 1
+      },
+      "seed": "3202608236903",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "072300000300014000500200900045000030700000004060000280001008006000450002000009140",
+      "solution": "872396451396514728514287963145872639728963514963145287451728396639451872287639145",
+      "effortScore": 197,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 44,
+        "hidden-single": 11,
+        "block-elimination": 4,
+        "finned-x-wing": 1,
+        "finned-swordfish": 1,
+        "w-wing": 3
+      },
+      "seed": "3202608237721",
+      "featuredTechniqueId": "finned-swordfish"
+    },
+    {
+      "givens": "009035008618000040400000000970304000000050000000907032000000006080000327100270800",
+      "solution": "729435168618792543453681279971324685342856791865917432237548916584169327196273854",
+      "effortScore": 154,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 40,
+        "hidden-single": 14,
+        "block-elimination": 2,
+        "hidden-unique-rectangle": 1,
+        "wxyz-wing": 2
+      },
+      "seed": "3202608233741",
+      "featuredTechniqueId": "hidden-unique-rectangle"
+    },
+    {
+      "givens": "590040203840230000030009000080003006600080002100900080000400020000096074408010069",
+      "solution": "596847213847231695231659748784123956659784132123965487965478321312596874478312569",
+      "effortScore": 154,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 40,
+        "hidden-single": 10,
+        "block-elimination": 1,
+        "wxyz-wing": 1,
+        "sashimi-x-wing": 1,
+        "xy-chain": 1,
+        "w-wing": 1
+      },
+      "seed": "3202608237839",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "570130608000200000002057003010000007008000200600000050900710300000003000204098071",
+      "solution": "579134628341286795862957413415362987798541236623879154986715342157423869234698571",
+      "effortScore": 199,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 42,
+        "hidden-single": 11,
+        "block-elimination": 2,
+        "xyz-wing": 2,
+        "w-wing": 1,
+        "xy-wing": 1,
+        "wxyz-wing": 2,
+        "naked-pair": 1
+      },
+      "seed": "3202608241641",
+      "featuredTechniqueId": "wxyz-wing"
+    },
+    {
+      "givens": "080005200400002001300100400004200010090608070010007900002001005700900008008700020",
+      "solution": "681475293457392681329186457574239816293618574816547932932861745745923168168754329",
+      "effortScore": 183,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 14,
+        "naked-single": 39,
+        "block-elimination": 2,
+        "hidden-pair": 3,
+        "simple-coloring": 1,
+        "w-wing": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608241074",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "020000003003060010000004067008270000150483072000051400670100000080020500500000020",
+      "solution": "726519843843762915915834267438276159159483672267951438672195384384627591591348726",
+      "effortScore": 318,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 15,
+        "naked-single": 37,
+        "block-elimination": 5,
+        "hidden-pair": 1,
+        "xy-wing": 2,
+        "xyz-wing": 1,
+        "hidden-unique-rectangle": 1,
+        "xy-chain": 5,
+        "swordfish": 1
+      },
+      "seed": "3202608241278",
+      "featuredTechniqueId": "swordfish"
+    },
+    {
+      "givens": "500030000000904100920001830190000200003000600002000058087600013005207000000010002",
+      "solution": "561738429738924165924561837196853274853472691472196358287649513315287946649315782",
+      "effortScore": 275,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 16,
+        "block-elimination": 7,
+        "w-wing": 1,
+        "hidden-unique-rectangle": 5,
+        "naked-single": 37,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608230504",
+      "featuredTechniqueId": "hidden-unique-rectangle"
+    },
+    {
+      "givens": "069052001030900200027130900800000000000205000000000009001069720004007080200380490",
+      "solution": "469752831138946257527138964813694572946275318752813649381469725694527183275381496",
+      "effortScore": 157,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 45,
+        "hidden-single": 6,
+        "block-elimination": 2,
+        "two-string-kite": 1,
+        "wxyz-wing": 2,
+        "xy-chain": 1,
+        "naked-pair": 1
+      },
+      "seed": "3202608238175",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "070043610106007020000100900005002300400030008003900700002009000040300109091780030",
+      "solution": "879243615156897423234165987985472361427631598613958742362519874748326159591784236",
+      "effortScore": 216,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 42,
+        "hidden-single": 8,
+        "naked-pair": 2,
+        "block-elimination": 3,
+        "two-string-kite": 1,
+        "x-wing": 1,
+        "naked-triple": 1,
+        "w-wing": 3,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608242002",
+      "featuredTechniqueId": "w-wing"
+    },
+    {
+      "givens": "000045001000030400000001380700080024008050900450010003017800000004070000300520000",
+      "solution": "863245791179638452245791386791386524638452917452917863917863245524179638386524179",
+      "effortScore": 240,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 18,
+        "block-elimination": 6,
+        "naked-pair": 1,
+        "hidden-pair": 1,
+        "finned-x-wing": 1,
+        "w-wing": 1,
+        "wxyz-wing": 1,
+        "simple-coloring": 1,
+        "sashimi-x-wing": 1,
+        "naked-single": 36,
+        "x-wing": 1
+      },
+      "seed": "4202608303730",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "009280750000409006200050000060000890802060304014000060000040005600103000048025100",
+      "solution": "439286751751439286286751439567314892892567314314892567173948625625173948948625173",
+      "effortScore": 216,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 42,
+        "hidden-single": 8,
+        "two-string-kite": 4,
+        "finned-swordfish": 1,
+        "block-elimination": 1,
+        "hidden-pair": 1,
+        "w-wing": 2,
+        "xy-wing": 1
+      },
+      "seed": "3202608238206",
+      "featuredTechniqueId": "finned-swordfish"
+    },
+    {
+      "givens": "300090000200300670090080350000530090010769040060028000079040030024003007000070002",
+      "solution": "351697824248315679796284351482531796513769248967428513679842135824153967135976482",
+      "effortScore": 228,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 40,
+        "hidden-single": 10,
+        "block-elimination": 7,
+        "hidden-pair": 1,
+        "xy-wing": 1,
+        "xyz-wing": 1,
+        "hidden-unique-rectangle": 3,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608233943",
+      "featuredTechniqueId": "hidden-unique-rectangle"
+    },
+    {
+      "givens": "000000000005020900309700800050260010208193704090047060007002103002030500000000000",
+      "solution": "826319475475826931319754826754268319268193754193547268547682193682931547931475682",
+      "effortScore": 316,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 43,
+        "hidden-single": 9,
+        "block-elimination": 1,
+        "two-string-kite": 4,
+        "x-wing": 1,
+        "xyz-wing": 1,
+        "w-wing": 3,
+        "xy-chain": 3,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608237938",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "060080015000003800089001000000347060600000003040296000000600190006800000910030040",
+      "solution": "364982715175463829289571634851347962692158473743296581537624198426819357918735246",
+      "effortScore": 185,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 13,
+        "naked-single": 40,
+        "block-elimination": 2,
+        "hidden-pair": 1,
+        "xy-wing": 2,
+        "w-wing": 1,
+        "wxyz-wing": 2
+      },
+      "seed": "3202608242646",
+      "featuredTechniqueId": "wxyz-wing"
+    },
+    {
+      "givens": "480000000500013407000000009100036070006274100070190006900000000301760002000000051",
+      "solution": "487529613529613487613487529195836274836274195274195836942351768351768942768942351",
+      "effortScore": 246,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 45,
+        "hidden-single": 7,
+        "naked-pair": 2,
+        "skyscraper": 4,
+        "two-string-kite": 1,
+        "simple-coloring": 1,
+        "naked-triple": 1,
+        "xy-wing": 1,
+        "w-wing": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "4202608338187",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "020018006000000000800060240009100500070209030008005400056090008000000000100750020",
+      "solution": "924318756567924183831567249249183567675249831318675492756492318492831675183756924",
+      "effortScore": 361,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 40,
+        "hidden-single": 15,
+        "block-elimination": 4,
+        "hidden-pair": 2,
+        "finned-x-wing": 1,
+        "w-wing": 1,
+        "xy-wing": 1,
+        "xyz-wing": 1,
+        "wxyz-wing": 1,
+        "xy-chain": 4,
+        "two-string-kite": 2,
+        "swordfish": 1,
+        "skyscraper": 1
+      },
+      "seed": "3202608235498",
+      "featuredTechniqueId": "swordfish"
+    },
+    {
+      "givens": "070600003000800500000745060103000206200108004507000308010574000009001000700009030",
+      "solution": "475692183962813547831745962183457296296138754547926318318574629629381475754269831",
+      "effortScore": 175,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 44,
+        "hidden-single": 7,
+        "naked-triple": 1,
+        "block-elimination": 1,
+        "skyscraper": 2,
+        "w-wing": 2,
+        "hidden-unique-rectangle": 1
+      },
+      "seed": "3202608235420",
+      "featuredTechniqueId": "hidden-unique-rectangle"
+    },
+    {
+      "givens": "820700000050020901009000000000400300200107005004008000000000400901060020000002097",
+      "solution": "823719564456823971719645238197456382238197645564238719382971456971564823645382197",
+      "effortScore": 207,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 25,
+        "naked-single": 32,
+        "block-elimination": 2,
+        "wxyz-wing": 2,
+        "skyscraper": 1,
+        "xy-chain": 1,
+        "xy-wing": 1
+      },
+      "seed": "3202608240330",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "460003001005200604100040050054000809000000000307000540010080005506001400800600032",
+      "solution": "468573921735219684192846357654732819981465273327198546213984765576321498849657132",
+      "effortScore": 295,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 40,
+        "hidden-single": 11,
+        "block-elimination": 7,
+        "two-string-kite": 4,
+        "w-wing": 1,
+        "wxyz-wing": 4,
+        "naked-pair": 1,
+        "skyscraper": 2
+      },
+      "seed": "3202608242875",
+      "featuredTechniqueId": "w-wing"
+    },
+    {
+      "givens": "035090070700054000000001000207000098800000004350000107000600000000430009060070450",
+      "solution": "435896271721354986689721345217543698896217534354968127543689712172435869968172453",
+      "effortScore": 233,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 15,
+        "block-elimination": 4,
+        "hidden-pair": 2,
+        "two-string-kite": 1,
+        "hidden-unique-rectangle": 2,
+        "simple-coloring": 1,
+        "x-wing": 1,
+        "xy-wing": 1,
+        "naked-single": 40
+      },
+      "seed": "4202608256693",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "006013502730400809002600010100000000045000130000000005020009300307002086908370200",
+      "solution": "896713542731425869452698713173254698245986137689137425524869371317542986968371254",
+      "effortScore": 207,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 43,
+        "hidden-single": 6,
+        "block-elimination": 4,
+        "hidden-pair": 2,
+        "naked-quad": 1,
+        "finned-x-wing": 1,
+        "finned-swordfish": 1,
+        "w-wing": 2,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608235559",
+      "featuredTechniqueId": "finned-swordfish"
+    },
+    {
+      "givens": "000030040000002705000007300624700010807103402010004857006800000109400000070010000",
+      "solution": "785931246391642785462587391624758913857193462913264857246875139139426578578319624",
+      "effortScore": 227,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 42,
+        "hidden-single": 9,
+        "block-elimination": 3,
+        "hidden-pair": 1,
+        "two-string-kite": 2,
+        "finned-x-wing": 1,
+        "hidden-unique-rectangle": 2,
+        "wxyz-wing": 2,
+        "naked-pair": 1
+      },
+      "seed": "3202608235793",
+      "featuredTechniqueId": "hidden-unique-rectangle"
+    },
+    {
+      "givens": "040009001000630000080500030790000403510000087604000025050006090000025000400700010",
+      "solution": "346879251125634879987512634798251463512463987634987125251346798879125346463798512",
+      "effortScore": 291,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 44,
+        "hidden-single": 9,
+        "block-elimination": 5,
+        "hidden-pair": 2,
+        "two-string-kite": 4,
+        "xyz-wing": 2,
+        "w-wing": 1,
+        "wxyz-wing": 1,
+        "xy-chain": 1,
+        "naked-pair": 2,
+        "xy-wing": 1
+      },
+      "seed": "3202608239107",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "000020035500009406000005080900260050604307809050098004060500000305900002890040000",
+      "solution": "189426735537819426246735981918264357624357819753198264462573198375981642891642573",
+      "effortScore": 233,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 38,
+        "hidden-single": 11,
+        "block-elimination": 5,
+        "naked-pair": 1,
+        "hidden-pair": 2,
+        "skyscraper": 1,
+        "two-string-kite": 2,
+        "xy-wing": 1,
+        "w-wing": 1,
+        "wxyz-wing": 2
+      },
+      "seed": "3202608243444",
+      "featuredTechniqueId": "wxyz-wing"
+    },
+    {
+      "givens": "018040600000607918000000030000039020400000001020810000040000000389704000006090740",
+      "solution": "918243675234657918675981234861439527493572861527816493742165389389724156156398742",
+      "effortScore": 185,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 40,
+        "hidden-single": 13,
+        "block-elimination": 2,
+        "two-string-kite": 1,
+        "x-wing": 1,
+        "w-wing": 2,
+        "simple-coloring": 1
+      },
+      "seed": "4202608298527",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "004003000305600010090017000030000570400000002071000080000840050050009108000700900",
+      "solution": "714523896325698714896417325632984571489175632571236489963841257257369148148752963",
+      "effortScore": 413,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 15,
+        "block-elimination": 8,
+        "naked-pair": 2,
+        "hidden-pair": 3,
+        "finned-x-wing": 1,
+        "swordfish": 1,
+        "xy-wing": 1,
+        "naked-single": 40,
+        "hidden-unique-rectangle": 1,
+        "sashimi-x-wing": 1,
+        "wxyz-wing": 2,
+        "xy-chain": 4,
+        "x-wing": 1,
+        "w-wing": 1
+      },
+      "seed": "7202608233639",
+      "featuredTechniqueId": "swordfish"
+    },
+    {
+      "givens": "000009000405000003000040271204093508000000000907860104372050000100000809000600000",
+      "solution": "721389645465172983893546271214793568658421397937865124372958416146237859589614732",
+      "effortScore": 189,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 49,
+        "hidden-single": 4,
+        "block-elimination": 2,
+        "two-string-kite": 1,
+        "xy-wing": 1,
+        "hidden-unique-rectangle": 3,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608237399",
+      "featuredTechniqueId": "hidden-unique-rectangle"
+    },
+    {
+      "givens": "090103040207005001003040000580300600020080010009006085000050800900600204050908070",
+      "solution": "895163742247895361163247598584319627726584913319726485671452839938671254452938176",
+      "effortScore": 230,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 40,
+        "hidden-single": 10,
+        "block-elimination": 6,
+        "skyscraper": 1,
+        "hidden-pair": 1,
+        "xy-chain": 3,
+        "w-wing": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608239626",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "410000002293406500070020000000700020057902610020001000000090040004508239900000058",
+      "solution": "416857392293416587578329461641785923857932614329641875785293146164578239932164758",
+      "effortScore": 163,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 45,
+        "hidden-single": 4,
+        "block-elimination": 3,
+        "naked-pair": 1,
+        "hidden-triple": 1,
+        "skyscraper": 1,
+        "w-wing": 1,
+        "wxyz-wing": 2
+      },
+      "seed": "3202608244308",
+      "featuredTechniqueId": "w-wing"
+    },
+    {
+      "givens": "306700080000098000004000010109300070000020000070004308030000100000170000090003206",
+      "solution": "326751489517498623984632715149386572863527941275914368438265197652179834791843256",
+      "effortScore": 254,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 23,
+        "block-elimination": 6,
+        "two-string-kite": 1,
+        "x-wing": 1,
+        "naked-single": 33,
+        "xyz-wing": 1,
+        "w-wing": 2,
+        "simple-coloring": 1,
+        "xy-wing": 1
+      },
+      "seed": "4202608351729",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "008407029900000070004209008860700000007020600000008014700502800080000002250803100",
+      "solution": "638417529925386471174259368863741295417925683592638714741592836386174952259863147",
+      "effortScore": 238,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 15,
+        "naked-single": 35,
+        "block-elimination": 7,
+        "skyscraper": 1,
+        "finned-swordfish": 1,
+        "w-wing": 1,
+        "wxyz-wing": 1,
+        "hidden-pair": 1,
+        "xy-wing": 3
+      },
+      "seed": "3202608237428",
+      "featuredTechniqueId": "finned-swordfish"
+    },
+    {
+      "givens": "058040200100000000760050000091062005500401006600580410000020038000000001005010670",
+      "solution": "358149267149276853762358194491762385583491726627583419914627538276835941835914672",
+      "effortScore": 221,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 36,
+        "hidden-single": 15,
+        "block-elimination": 4,
+        "skyscraper": 2,
+        "x-wing": 1,
+        "xyz-wing": 1,
+        "hidden-unique-rectangle": 2,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608238487",
+      "featuredTechniqueId": "hidden-unique-rectangle"
+    },
+    {
+      "givens": "000900650000080400000650782600000901014000270207000005149036000002010000056007000",
+      "solution": "728941653563782419491653782635278941914365278287194365149536827872419536356827194",
+      "effortScore": 205,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 41,
+        "hidden-single": 10,
+        "block-elimination": 4,
+        "xyz-wing": 1,
+        "two-string-kite": 1,
+        "w-wing": 2,
+        "wxyz-wing": 1,
+        "xy-chain": 1
+      },
+      "seed": "3202608240072",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "008600000500140000310002000057309201000010000401508390000900063000021005000006800",
+      "solution": "278695134569143728314782659857369241936214587421578396182957463643821975795436812",
+      "effortScore": 156,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 48,
+        "hidden-single": 4,
+        "block-elimination": 3,
+        "naked-pair": 1,
+        "xy-wing": 1,
+        "wxyz-wing": 2,
+        "w-wing": 1
+      },
+      "seed": "3202608245035",
+      "featuredTechniqueId": "wxyz-wing"
+    },
+    {
+      "givens": "050672300000005070020480009003040700010207060002060100300059020060100000007826030",
+      "solution": "159672384834915276726483519683541792415297863972368145341759628268134957597826431",
+      "effortScore": 193,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 40,
+        "hidden-single": 9,
+        "block-elimination": 5,
+        "simple-coloring": 1,
+        "wxyz-wing": 1,
+        "xy-wing": 2,
+        "w-wing": 1,
+        "naked-pair": 1
+      },
+      "seed": "3202608236903",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "060400850000001002100000470580100200090000080002005096015000008400700000037009020",
+      "solution": "269473851374851962158962473583196247691247385742385196915624738426738519837519624",
+      "effortScore": 233,
+      "hardestTechniqueId": "jellyfish",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 39,
+        "hidden-single": 14,
+        "block-elimination": 2,
+        "two-string-kite": 1,
+        "x-wing": 1,
+        "xy-wing": 2,
+        "xyz-wing": 1,
+        "finned-swordfish": 2,
+        "jellyfish": 1
+      },
+      "seed": "3202608234238",
+      "featuredTechniqueId": "jellyfish"
+    },
+    {
+      "givens": "000004065005100000009060008020070040017000520030020010700030600000008900490200000",
+      "solution": "178394265265187493349562178526871349817943526934625817781439652652718934493256781",
+      "effortScore": 209,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 12,
+        "naked-single": 43,
+        "block-elimination": 7,
+        "naked-pair": 1,
+        "w-wing": 1,
+        "hidden-unique-rectangle": 1,
+        "wxyz-wing": 1,
+        "two-string-kite": 1,
+        "xy-wing": 1
+      },
+      "seed": "3202608231108",
+      "featuredTechniqueId": "hidden-unique-rectangle"
+    },
+    {
+      "givens": "009000100000806000060004307500070890010080030098020006105900020000107000006000500",
+      "solution": "249735168753816942861294357532671894617489235498523716175968423324157689986342571",
+      "effortScore": 200,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 16,
+        "naked-single": 38,
+        "block-elimination": 3,
+        "hidden-pair": 1,
+        "wxyz-wing": 2,
+        "xyz-wing": 1,
+        "xy-wing": 1,
+        "xy-chain": 1
+      },
+      "seed": "3202608241291",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "006092000005803100000600002504000090830000045070000308100009000003701600000350800",
+      "solution": "716592483295843167348617952524138796831976245679425318187269534453781629962354871",
+      "effortScore": 277,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 4,
+        "block-elimination": 4,
+        "naked-single": 49,
+        "naked-pair": 3,
+        "hidden-pair": 1,
+        "skyscraper": 1,
+        "two-string-kite": 3,
+        "xy-wing": 1,
+        "xyz-wing": 1,
+        "w-wing": 1,
+        "wxyz-wing": 3
+      },
+      "seed": "3202608245348",
+      "featuredTechniqueId": "w-wing"
+    },
+    {
+      "givens": "007003008001900060300100007030001700050602040004500030600004005010005600900300100",
+      "solution": "597263418841957362362148597236481759759632841184579236623814975418795623975326184",
+      "effortScore": 183,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 14,
+        "naked-single": 39,
+        "block-elimination": 2,
+        "hidden-pair": 3,
+        "simple-coloring": 1,
+        "w-wing": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608241074",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "005008092007200503000000080104700000069000820000003405080000000503007200740800300",
+      "solution": "435178692817269543926354781154782936369541827278693415682935174593417268741826359",
+      "effortScore": 193,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 40,
+        "hidden-single": 13,
+        "xyz-wing": 1,
+        "finned-swordfish": 2,
+        "xy-wing": 2,
+        "w-wing": 1
+      },
+      "seed": "3202608238465",
+      "featuredTechniqueId": "finned-swordfish"
+    },
+    {
+      "givens": "040070000095148000700500000006952040014000920020814300000003009000295410000080070",
+      "solution": "148376592295148736763529184376952841814637925529814367481763259637295418952481673",
+      "effortScore": 145,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 41,
+        "hidden-single": 8,
+        "block-elimination": 2,
+        "hidden-pair": 1,
+        "hidden-unique-rectangle": 1,
+        "wxyz-wing": 2
+      },
+      "seed": "3202608239016",
+      "featuredTechniqueId": "hidden-unique-rectangle"
+    },
+    {
+      "givens": "006000300001230706000046805203060000000000000000010903704150000508023600009000500",
+      "solution": "476581392851239746932746815293467158185392467647815923764158239518923674329674581",
+      "effortScore": 209,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 38,
+        "hidden-single": 15,
+        "block-elimination": 2,
+        "naked-pair": 2,
+        "skyscraper": 1,
+        "w-wing": 2,
+        "wxyz-wing": 1,
+        "xy-chain": 1
+      },
+      "seed": "3202608240647",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "480005000702800000035900000004301090007000500050209400000003720000006103000700046",
+      "solution": "486135972792864315135927684864351297927648531351279468648513729279486153513792846",
+      "effortScore": 281,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 37,
+        "hidden-single": 16,
+        "block-elimination": 5,
+        "two-string-kite": 1,
+        "finned-x-wing": 2,
+        "xy-wing": 2,
+        "w-wing": 2,
+        "skyscraper": 1,
+        "wxyz-wing": 2,
+        "naked-pair": 1
+      },
+      "seed": "3202608245903",
+      "featuredTechniqueId": "wxyz-wing"
+    },
+    {
+      "givens": "003060000906007000070034000530090080002040900060070034000450060000900807000080300",
+      "solution": "453169278916827453278534691534691782782345916169278534827453169345916827691782345",
+      "effortScore": 240,
+      "hardestTechniqueId": "simple-coloring",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "hidden-single": 18,
+        "block-elimination": 6,
+        "naked-pair": 1,
+        "hidden-pair": 1,
+        "finned-x-wing": 1,
+        "w-wing": 1,
+        "wxyz-wing": 1,
+        "simple-coloring": 1,
+        "sashimi-x-wing": 1,
+        "naked-single": 36,
+        "x-wing": 1
+      },
+      "seed": "4202608303730",
+      "featuredTechniqueId": "simple-coloring"
+    },
+    {
+      "givens": "200900010090060030000050704008600000160000079000009200603090000080030040040007006",
+      "solution": "235974618497168532816352794978621453162543879354789261623495187781236945549817326",
+      "effortScore": 173,
+      "hardestTechniqueId": "finned-swordfish",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 44,
+        "hidden-single": 11,
+        "block-elimination": 3,
+        "finned-swordfish": 2,
+        "naked-pair": 2,
+        "swordfish": 1
+      },
+      "seed": "3202608247844",
+      "featuredTechniqueId": "swordfish"
+    },
+    {
+      "givens": "040700300081200056005000000506180007000000000100047503000000800890005630003009070",
+      "solution": "249756318381294756765318294536182947974563182128947563457631829892475631613829475",
+      "effortScore": 161,
+      "hardestTechniqueId": "hidden-unique-rectangle",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 42,
+        "hidden-single": 11,
+        "block-elimination": 5,
+        "w-wing": 1,
+        "hidden-unique-rectangle": 1,
+        "wxyz-wing": 1
+      },
+      "seed": "3202608231505",
+      "featuredTechniqueId": "hidden-unique-rectangle"
+    },
+    {
+      "givens": "008001007000400000209030806007060080300000002040070600604020509000003000100700400",
+      "solution": "468291357573486921219537846927365184356814792841972635634128579795643218182759463",
+      "effortScore": 249,
+      "hardestTechniqueId": "xy-chain",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 46,
+        "hidden-single": 9,
+        "block-elimination": 1,
+        "skyscraper": 1,
+        "wxyz-wing": 2,
+        "xy-chain": 2,
+        "two-string-kite": 3,
+        "xy-wing": 2
+      },
+      "seed": "3202608241545",
+      "featuredTechniqueId": "xy-chain"
+    },
+    {
+      "givens": "000000900006980501007020030000014809010000070809270000090050600608092100003000000",
+      "solution": "521436987436987521987521436275314869314869275869275314792153648648792153153648792",
+      "effortScore": 215,
+      "hardestTechniqueId": "w-wing",
+      "maximumChainDepth": 0,
+      "techniqueHistogram": {
+        "naked-single": 43,
+        "hidden-single": 10,
+        "block-elimination": 7,
+        "two-string-kite": 1,
+        "w-wing": 2,
+        "xy-wing": 2,
+        "wxyz-wing": 1,
+        "naked-pair": 1
+      },
+      "seed": "7202608230221",
+      "featuredTechniqueId": "w-wing"
+    }
+  ]
+}

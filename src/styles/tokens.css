@@ -1,0 +1,23 @@
+:root {
+  --color-paper: #fbfaf7;
+  --color-surface: #ffffff;
+  --color-ink: #20242a;
+  --color-muted: #6e747c;
+  --color-line: #c9cdd2;
+  --color-grid: #20242a;
+  --color-cobalt: #275dad;
+  --color-cobalt-soft: #e4eefb;
+  --color-value-match: #cfe9e5;
+  --color-candidate-match: #eee2f6;
+  --color-green: #2d7d5d;
+  --color-green-soft: #dff2e9;
+  --color-coral: #c94d43;
+  --color-coral-soft: #fbe5e1;
+  --color-yellow: #f2c94c;
+  --color-gold-soft: #fff1bd;
+  --shadow-raised: 0 12px 30px rgb(32 36 42 / 10%);
+  --radius-small: 4px;
+  --radius-medium: 8px;
+  --font-display: Charter, Cambria, Georgia, serif;
+  --font-body: Aptos, 'Trebuchet MS', sans-serif;
+}

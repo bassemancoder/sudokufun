@@ -1,0 +1,136 @@
+.settingsPage {
+  width: min(100%, 720px);
+  margin: 0 auto;
+}
+
+.intro {
+  margin-bottom: 28px;
+}
+
+.intro p {
+  margin: 0 0 6px;
+  color: var(--color-cobalt);
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.intro h1 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 40px;
+}
+
+.group {
+  border-top: 2px solid var(--color-ink);
+}
+
+.group + .group {
+  margin-top: 30px;
+}
+
+.group h2 {
+  margin: 0;
+  padding: 14px 0 9px;
+  font-family: var(--font-display);
+  font-size: 18px;
+}
+
+.setting {
+  display: flex;
+  min-height: 58px;
+  padding: 10px 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid var(--color-line);
+  color: var(--color-ink);
+  font-weight: 700;
+}
+
+.setting:last-child {
+  border-bottom: 1px solid var(--color-line);
+}
+
+.toggle {
+  position: relative;
+  width: 46px;
+  height: 26px;
+  flex: 0 0 auto;
+  margin: 0;
+  appearance: none;
+  border: 1px solid var(--color-line);
+  border-radius: 13px;
+  background: #e5e7e9;
+  cursor: pointer;
+}
+
+.toggle::after {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--color-surface);
+  box-shadow: 0 1px 3px rgb(32 36 42 / 25%);
+  content: '';
+  transition: transform 140ms ease;
+}
+
+.toggle:checked {
+  border-color: var(--color-cobalt);
+  background: var(--color-cobalt);
+}
+
+.toggle:checked::after {
+  transform: translateX(20px);
+}
+
+.sizeSetting {
+  padding: 14px 0 16px;
+  margin: 0;
+  border: 0;
+  border-top: 1px solid var(--color-line);
+}
+
+.sizeSetting:last-child {
+  border-bottom: 1px solid var(--color-line);
+}
+
+.sizeSetting legend {
+  padding: 0;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.sizeOptions {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 5px;
+}
+
+.sizeOption,
+.sizeActive {
+  min-width: 0;
+  min-height: 44px;
+  padding: 6px 4px;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-small);
+  color: var(--color-ink);
+  background: var(--color-surface);
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.sizeActive {
+  border-color: var(--color-cobalt);
+  color: var(--color-cobalt);
+  background: var(--color-cobalt-soft);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .toggle::after {
+    transition: none;
+  }
+}

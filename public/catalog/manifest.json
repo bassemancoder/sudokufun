@@ -1,0 +1,429 @@
+{
+  "catalogId": "catalog-v1",
+  "pageSize": 1000,
+  "techniqueVersion": 4,
+  "counts": {
+    "entry": 2000,
+    "easy": 2000,
+    "medium": 2250,
+    "hard": 2250,
+    "expert": 1050,
+    "master": 300,
+    "impossible": 150
+  },
+  "hardestTechniqueHistograms": {
+    "entry": {
+      "naked-single": 2000
+    },
+    "easy": {
+      "hidden-single": 1950,
+      "block-elimination": 50
+    },
+    "medium": {
+      "skyscraper": 608,
+      "xyz-wing": 107,
+      "two-string-kite": 879,
+      "naked-triple": 28,
+      "hidden-pair": 68,
+      "xy-wing": 492,
+      "hidden-triple": 8,
+      "sashimi-x-wing": 15,
+      "x-wing": 16,
+      "finned-x-wing": 29
+    },
+    "hard": {
+      "simple-coloring": 453,
+      "jellyfish": 5,
+      "xy-chain": 475,
+      "hidden-unique-rectangle": 671,
+      "w-wing": 531,
+      "finned-swordfish": 11,
+      "sashimi-swordfish": 17,
+      "finned-jellyfish": 28,
+      "sashimi-jellyfish": 36,
+      "swordfish": 6,
+      "bivalue-universal-grave": 9,
+      "unique-rectangle": 8
+    },
+    "expert": {
+      "empty-rectangle": 325,
+      "multi-coloring": 725
+    },
+    "master": {
+      "als-xy-wing": 289,
+      "sue-de-coq": 11
+    },
+    "impossible": {
+      "als-xy-wing": 146,
+      "sue-de-coq": 4
+    }
+  },
+  "stepTechniqueHistograms": {
+    "entry": {
+      "naked-single": 71086
+    },
+    "easy": {
+      "naked-single": 86329,
+      "hidden-single": 12246,
+      "block-elimination": 127
+    },
+    "medium": {
+      "hidden-single": 28093,
+      "naked-single": 89404,
+      "block-elimination": 7784,
+      "skyscraper": 1252,
+      "x-wing": 529,
+      "xy-wing": 1518,
+      "xyz-wing": 307,
+      "two-string-kite": 1328,
+      "naked-pair": 2083,
+      "hidden-pair": 1137,
+      "naked-triple": 289,
+      "finned-x-wing": 406,
+      "sashimi-x-wing": 120,
+      "hidden-triple": 65,
+      "naked-quad": 20,
+      "hidden-quad": 4
+    },
+    "hard": {
+      "naked-single": 90561,
+      "hidden-single": 28022,
+      "block-elimination": 9178,
+      "simple-coloring": 525,
+      "wxyz-wing": 2491,
+      "naked-pair": 2117,
+      "xy-wing": 1243,
+      "two-string-kite": 1793,
+      "x-wing": 514,
+      "xyz-wing": 597,
+      "finned-swordfish": 540,
+      "jellyfish": 14,
+      "hidden-pair": 1242,
+      "naked-triple": 293,
+      "finned-x-wing": 607,
+      "xy-chain": 1687,
+      "hidden-unique-rectangle": 1202,
+      "skyscraper": 880,
+      "unique-rectangle": 159,
+      "w-wing": 2251,
+      "swordfish": 203,
+      "hidden-triple": 86,
+      "sashimi-swordfish": 253,
+      "bivalue-universal-grave": 109,
+      "sashimi-x-wing": 158,
+      "finned-jellyfish": 57,
+      "sashimi-jellyfish": 41,
+      "naked-quad": 8
+    },
+    "expert": {
+      "naked-single": 41221,
+      "hidden-single": 14328,
+      "block-elimination": 4459,
+      "hidden-pair": 612,
+      "finned-swordfish": 396,
+      "wxyz-wing": 1157,
+      "grouped-chain": 2108,
+      "empty-rectangle": 579,
+      "xyz-wing": 425,
+      "two-string-kite": 828,
+      "multi-coloring": 982,
+      "naked-pair": 1413,
+      "skyscraper": 290,
+      "hidden-unique-rectangle": 706,
+      "x-wing": 132,
+      "sashimi-swordfish": 260,
+      "xy-wing": 717,
+      "hidden-triple": 105,
+      "w-wing": 647,
+      "sashimi-x-wing": 143,
+      "finned-x-wing": 149,
+      "xy-chain": 1237,
+      "simple-coloring": 170,
+      "naked-triple": 72,
+      "finned-jellyfish": 129,
+      "unique-rectangle": 65
+    },
+    "master": {
+      "naked-single": 12557,
+      "hidden-single": 3622,
+      "block-elimination": 1497,
+      "two-string-kite": 205,
+      "w-wing": 198,
+      "hidden-unique-rectangle": 163,
+      "xy-chain": 308,
+      "als-xy-wing": 685,
+      "wxyz-wing": 297,
+      "hidden-pair": 174,
+      "finned-x-wing": 110,
+      "xyz-wing": 115,
+      "sashimi-swordfish": 8,
+      "naked-pair": 299,
+      "finned-swordfish": 45,
+      "fireworks": 3,
+      "unique-rectangle": 12,
+      "sue-de-coq": 19,
+      "multi-coloring": 19,
+      "grouped-chain": 27,
+      "skyscraper": 76,
+      "xy-wing": 118,
+      "hidden-triple": 17,
+      "x-wing": 51,
+      "naked-triple": 39,
+      "sashimi-x-wing": 13,
+      "finned-jellyfish": 4,
+      "sashimi-jellyfish": 2,
+      "swordfish": 13,
+      "bivalue-universal-grave": 6,
+      "jellyfish": 1,
+      "naked-quad": 3,
+      "simple-coloring": 3
+    },
+    "impossible": {
+      "hidden-single": 1943,
+      "block-elimination": 895,
+      "naked-single": 6256,
+      "naked-pair": 225,
+      "two-string-kite": 150,
+      "finned-x-wing": 106,
+      "hidden-unique-rectangle": 117,
+      "wxyz-wing": 193,
+      "multi-coloring": 36,
+      "grouped-chain": 210,
+      "xy-chain": 205,
+      "xyz-wing": 69,
+      "w-wing": 123,
+      "als-xy-wing": 419,
+      "unique-rectangle": 3,
+      "hidden-pair": 101,
+      "x-wing": 27,
+      "xy-wing": 49,
+      "skyscraper": 28,
+      "naked-triple": 28,
+      "finned-swordfish": 22,
+      "sashimi-x-wing": 17,
+      "hidden-triple": 9,
+      "fireworks": 1,
+      "sue-de-coq": 10,
+      "finned-jellyfish": 1,
+      "bivalue-universal-grave": 2,
+      "naked-quad": 4,
+      "swordfish": 7,
+      "simple-coloring": 7,
+      "sashimi-swordfish": 7,
+      "almost-locked-set": 3,
+      "empty-rectangle": 3
+    }
+  },
+  "featuredTechniqueHistograms": {
+    "entry": {},
+    "easy": {},
+    "medium": {
+      "x-wing": 261,
+      "xy-wing": 282,
+      "skyscraper": 281,
+      "naked-pair": 208,
+      "finned-x-wing": 217,
+      "xyz-wing": 281,
+      "two-string-kite": 281,
+      "hidden-pair": 206,
+      "sashimi-x-wing": 85,
+      "naked-triple": 101,
+      "hidden-triple": 34,
+      "naked-quad": 9,
+      "hidden-quad": 4
+    },
+    "hard": {
+      "simple-coloring": 450,
+      "finned-swordfish": 142,
+      "xy-chain": 450,
+      "unique-rectangle": 128,
+      "wxyz-wing": 225,
+      "swordfish": 128,
+      "hidden-unique-rectangle": 223,
+      "w-wing": 225,
+      "sashimi-swordfish": 118,
+      "bivalue-universal-grave": 99,
+      "finned-jellyfish": 24,
+      "sashimi-jellyfish": 26,
+      "jellyfish": 12
+    },
+    "expert": {
+      "empty-rectangle": 350,
+      "multi-coloring": 350,
+      "grouped-chain": 350
+    },
+    "master": {},
+    "impossible": {}
+  },
+  "featuredFamilyHistograms": {
+    "entry": {},
+    "easy": {},
+    "medium": {
+      "fish": 563,
+      "wings": 563,
+      "single-digit-patterns": 562,
+      "subsets": 562
+    },
+    "hard": {
+      "coloring": 450,
+      "fish": 450,
+      "chains": 450,
+      "uniqueness": 450,
+      "wings": 450
+    },
+    "expert": {
+      "patterns": 350,
+      "coloring": 350,
+      "chains": 350
+    },
+    "master": {},
+    "impossible": {}
+  },
+  "difficultyProfileSummaries": {
+    "entry": {
+      "minimumTierSteps": 0,
+      "minimumDistinctTierTechniques": 0,
+      "tierStepHistogram": {
+        "35": 914,
+        "36": 1086
+      },
+      "distinctTierTechniqueHistogram": {
+        "1": 2000
+      }
+    },
+    "easy": {
+      "minimumTierSteps": 0,
+      "minimumDistinctTierTechniques": 0,
+      "tierStepHistogram": {
+        "1": 247,
+        "2": 245,
+        "3": 195,
+        "4": 193,
+        "5": 171,
+        "6": 163,
+        "7": 128,
+        "8": 129,
+        "9": 115,
+        "10": 89,
+        "11": 74,
+        "12": 53,
+        "13": 39,
+        "14": 36,
+        "15": 37,
+        "16": 27,
+        "17": 17,
+        "18": 9,
+        "19": 14,
+        "20": 4,
+        "21": 2,
+        "22": 5,
+        "23": 4,
+        "24": 1,
+        "26": 1,
+        "27": 2
+      },
+      "distinctTierTechniqueHistogram": {
+        "1": 1950,
+        "2": 50
+      }
+    },
+    "medium": {
+      "minimumTierSteps": 3,
+      "minimumDistinctTierTechniques": 2,
+      "tierStepHistogram": {
+        "3": 1101,
+        "4": 566,
+        "5": 302,
+        "6": 131,
+        "7": 80,
+        "8": 34,
+        "9": 18,
+        "10": 8,
+        "11": 5,
+        "12": 2,
+        "13": 1,
+        "14": 1,
+        "15": 1
+      },
+      "distinctTierTechniqueHistogram": {
+        "2": 684,
+        "3": 1031,
+        "4": 380,
+        "5": 114,
+        "6": 26,
+        "7": 13,
+        "8": 2
+      }
+    },
+    "hard": {
+      "minimumTierSteps": 3,
+      "minimumDistinctTierTechniques": 2,
+      "tierStepHistogram": {
+        "3": 981,
+        "4": 590,
+        "5": 299,
+        "6": 173,
+        "7": 105,
+        "8": 41,
+        "9": 23,
+        "10": 13,
+        "11": 14,
+        "12": 5,
+        "13": 4,
+        "15": 2
+      },
+      "distinctTierTechniqueHistogram": {
+        "2": 900,
+        "3": 937,
+        "4": 235,
+        "5": 147,
+        "6": 20,
+        "7": 11
+      }
+    },
+    "expert": {
+      "minimumTierSteps": 3,
+      "minimumDistinctTierTechniques": 2,
+      "tierStepHistogram": {
+        "3": 642,
+        "4": 304,
+        "5": 98,
+        "6": 5,
+        "7": 1
+      },
+      "distinctTierTechniqueHistogram": {
+        "2": 941,
+        "3": 109
+      }
+    },
+    "master": {
+      "minimumTierSteps": 0,
+      "minimumDistinctTierTechniques": 0,
+      "tierStepHistogram": {
+        "1": 136,
+        "2": 69,
+        "3": 38,
+        "4": 19,
+        "5": 15,
+        "6": 8,
+        "7": 9,
+        "8": 3,
+        "10": 3
+      },
+      "distinctTierTechniqueHistogram": {
+        "1": 293,
+        "2": 7
+      }
+    },
+    "impossible": {
+      "minimumTierSteps": 0,
+      "minimumDistinctTierTechniques": 0,
+      "tierStepHistogram": {
+        "0": 150
+      },
+      "distinctTierTechniqueHistogram": {
+        "0": 150
+      }
+    }
+  }
+}

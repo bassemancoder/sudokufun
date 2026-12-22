@@ -1,0 +1,103 @@
+.app {
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: linear-gradient(rgb(39 93 173 / 4%) 1px, transparent 1px), var(--color-paper);
+  background-size: 100% 32px;
+}
+
+.header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 20px;
+  border-bottom: 2px solid var(--color-ink);
+}
+
+.brand {
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.tagline {
+  color: var(--color-muted);
+  font-size: 13px;
+}
+
+.main {
+  width: min(100%, 1120px);
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+@media (min-width: 720px) {
+  .main {
+    padding: 40px 24px 64px;
+  }
+}
+
+.primaryNav {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.primaryNav a {
+  color: var(--color-ink);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+@media (max-width: 560px) {
+  .tagline {
+    display: none;
+  }
+
+  .app:has([data-game-page]) > .header {
+    display: none;
+  }
+
+  .main:has([data-game-page]) {
+    padding: 8px 8px 28px;
+  }
+
+  .primaryNav {
+    gap: 9px;
+  }
+
+  .primaryNav a {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 360px) {
+  .header {
+    flex-wrap: wrap;
+    padding: 14px 16px;
+  }
+
+  .brand {
+    white-space: nowrap;
+  }
+
+  .primaryNav {
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
+  }
+}
+
+.primaryNav .settingsLink {
+  display: grid;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-small);
+}
