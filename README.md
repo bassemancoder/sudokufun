@@ -1,5 +1,7 @@
 # Sudoku Fun
 
+### [▶ Play in your browser](https://bassemancoder.github.io/sudokufun/)
+
 A mobile-first Sudoku PWA built with React, TypeScript, and Vite. The application runs entirely in the browser, stores progress in IndexedDB, and loads a committed catalog of uniquely solvable puzzles.
 
 ## Run locally
@@ -133,6 +135,28 @@ pwsh ./scripts/deploy-azure.ps1 `
 ```
 
 If the custom domain already points somewhere else, deployment stops before replacing DNS. Use `-ReplaceDnsRecord` only after confirming the existing target can be safely replaced.
+
+## GitHub Pages
+
+Every push to `main` runs [the build workflow](.github/workflows/build.yml): it tests, lints, and builds the game with `/<repository>/` as its base path, then publishes it. A fork only needs **Settings > Pages > Source** set to **GitHub Actions**.
+
+To preview that build locally:
+
+```bash
+VITE_BASE_PATH=/sudokufun/ npm run build
+npm run preview:pages
+```
+
+## Sudoku core package
+
+The solvers, puzzle generator, techniques, and hints are a standalone library in [packages/sudoku-core](packages/sudoku-core/README.md). The same workflow packages it, installs it in a separate project to test it, and keeps it as the `sudokufun-core` artifact of each run. Run `npm run core:pack` to do the same locally.
+
+To release a version, set it in `packages/sudoku-core/package.json`, then push a matching tag:
+
+```bash
+git tag core-v0.1.0
+git push origin core-v0.1.0
+```
 
 ## License
 

@@ -1,8 +1,14 @@
 {
   "name": "@sudokufun/core",
   "version": "0.1.0",
+  "description": "Dependency-free Sudoku solvers, logical techniques, puzzle generation, and hints.",
   "license": "MIT",
   "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bassemancoder/sudokufun.git",
+    "directory": "packages/sudoku-core"
+  },
   "type": "module",
   "sideEffects": false,
   "files": [
@@ -40,7 +46,7 @@
     }
   },
   "scripts": {
-    "build": "vite build && tsc -p tsconfig.build.json",
+    "build": "vite build && tsc -p tsconfig.build.json && node ./declaration-extensions.mjs",
     "test": "vitest run",
     "smoke": "node ./smoke.mjs"
   }

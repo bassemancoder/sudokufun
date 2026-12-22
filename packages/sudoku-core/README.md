@@ -4,7 +4,15 @@ Dependency-free TypeScript Sudoku models, exact solvers, logical techniques,
 deterministic generation, and semantic hints. It runs in browsers and Node.js
 without React, persistence, DOM, worker, or catalog dependencies.
 
-This package is internal while its public API is stabilized.
+## Install
+
+Each [release](https://github.com/bassemancoder/sudokufun/releases) tagged `core-v<version>` attaches the package. It is not on the npm registry, so install it by URL:
+
+```bash
+npm install https://github.com/bassemancoder/sudokufun/releases/download/core-v<version>/sudokufun-core-<version>.tgz
+```
+
+The package is ESM only and includes its type declarations. Its API may still change before 1.0.
 
 ## Entrypoints
 
